@@ -16,11 +16,11 @@ MODELS={
  'shafts':dict(title='Machined shafts on a conveyor (generated)',variable='Shaft diameter',units='mm',
   question='Estimate mean diameter across the production run. Compare a random-start systematic inspection with random sampling, then turn on a periodic machining problem.',
   population='1,200 generated shafts in production order. A tool is replaced every 200 shafts; a small wear trend restarts after replacement. Each unit is one shaft.',
-  layout='A wrapped production-order heatmap: 50 consecutive shafts per displayed row, not 24 separate physical lines. Tool runs are real groups within this generated model; cartons contain 50 shafts.',
+  layout='Each row is a carton containing 50 consecutive shafts. Columns are positions 1–50 inside that carton. A tool-use period contains the 200 shafts made between two tool changes.',
   stratum_label='Tool run',cluster_label='Carton',visual='conveyor',default_method='Systematic (one random start)',
   recommended='Systematic random-start inspection for routine coverage; compare with SRS when periodic faults are present',
   source_url='https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc32.htm',
-  x_title='Position within displayed 50-shaft segment',y_title='Consecutive production segment',
+  x_title='Shaft position inside carton (1–50)',y_title='Carton, filled in production order',
   lower_limit=19.95,upper_limit=20.05,nominal=20.,
   mechanism='Diameter = 20 mm + centered linear wear within each 200-shaft tool run + small run offset + independent normal measurement/process noise. Optional period-20 oscillation illustrates systematic aliasing.'),
  'production_lines':dict(title='Parts from five production lines (generated)',variable='Part diameter',units='mm',
@@ -75,7 +75,7 @@ def generate_engineering_population(case,config=None):
             run=i//200;wear=.02*((i%200)/199-.5)
             periodic=.035*np.sin(2*np.pi*i/20) if c['periodic'] else 0.
             value=20+b*(wear+run_offsets[run]+periodic)+rng.normal(0,.012*w)
-            add(value,f'Tool run {run+1:02d}',f'Carton {i//50+1:02d}',i%50,i//50,i%50+1,f'Segment {i//50+1:02d}',
+            add(value,f'Tool run {run+1:02d}',f'Carton {i//50+1:02d}',i%50+1,i//50,i%50+1,f'Carton {i//50+1}: shafts {i//50*50+1}–{(i//50+1)*50}',
                 shaft_number=i+1,tool_run=run+1,tool_age_shafts=i%200,periodic_component_mm=b*periodic)
     elif case=='production_lines':
         for line,(N,offset,sd) in enumerate(zip([480,360,240,180,120],[0,.025,-.020,.040,-.035],[.010,.020,.015,.030,.012]),1):
@@ -138,7 +138,9 @@ def write_default_populations(directory=None):
     for case in ENGINEERING_CASES:
         f,meta=generate_engineering_population(case);f.to_csv(root/meta['file'],index=False);catalog[case]=meta
     (root/'sources.json').write_text(json.dumps(catalog,indent=2,ensure_ascii=False))
-    return catalog
+    from community_sampling import write_community_defaults
+    write_community_defaults(root)
+    return json.loads((root/'sources.json').read_text())
 
 
 if __name__=='__main__':

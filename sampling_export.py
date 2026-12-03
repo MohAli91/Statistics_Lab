@@ -8,8 +8,19 @@ from openpyxl.formatting.rule import ColorScaleRule
 from openpyxl.utils import get_column_letter
 
 
+HYPOTHESIS_FIELDS=['mu0','null_mean','alpha','alternative','p_value','reject','working_p_value','working_reject']
+
+def confidence_results(frame):
+    """Public collection results contain sampling/interval fields only."""
+    clean=frame.drop(columns=HYPOTHESIS_FIELDS+['covers','working_covers','analysis_note'],errors='ignore').copy()
+    return clean
+
+
 def sampling_workbook(population,metadata,config,sample=None,summary=None,repeated=None,draws=None,parameters=None):
     b=io.BytesIO()
+    if summary is not None:summary=summary.drop(HYPOTHESIS_FIELDS+['covers','working_covers'],errors='ignore')
+    if repeated is not None:repeated=confidence_results(repeated)
+    parameters={k:v for k,v in (parameters or {}).items() if k not in HYPOTHESIS_FIELDS}
     params=[('Scenario',metadata['title']),('Variable',metadata['variable']),('Units',metadata['units']),
             ('Population definition',metadata['population']),('Layout',metadata['layout']),
             ('Sampling method',config['method']),('Design settings',json.dumps(config)),
@@ -17,7 +28,7 @@ def sampling_workbook(population,metadata,config,sample=None,summary=None,repeat
             ('Creation method' if metadata.get('data_kind')=='generated' else 'Download URL', 'engineering_sampling.py; recipe below' if metadata.get('data_kind')=='generated' else metadata['download_url']),('Source license/notes',metadata['license']),
             ('Preprocessing',metadata['preprocessing']),('Population recipe SHA256' if metadata.get('data_kind')=='generated' else 'Source file SHA256',metadata['raw_sha256']),
             ('Frame CSV SHA256',metadata['csv_sha256']),
-            ('Inference','Approximate design-aware t intervals use finite-population corrections. Systematic single-start and convenience inference is available only as explicitly labeled working-SRS analysis.'),
+            ('Inference','Mean confidence intervals account for the sampling design when available. Single-start systematic and convenience intervals use a stated simple-random-sample approximation.'),
             ('Repeat interpretation','Each replicate redraws a sample independently from the SAME fixed frame. This is not bootstrap sampling from the first sample.')]
     if metadata.get('data_kind')=='generated':
         params.extend([('Data kind','Generated teaching population; not field measurements'),('Generation recipe',json.dumps(metadata['model_parameters'])),('Illustrative limits',json.dumps({'lower':metadata.get('lower_limit'),'upper':metadata.get('upper_limit')})),('Process model',metadata['mechanism'])])

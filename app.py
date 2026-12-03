@@ -463,7 +463,7 @@ def playback():
 st.title('🎲 Applied Statistics Simulation Lab')
 st.caption('Watch randomness. Collect evidence. Compare populations.')
 with st.sidebar:
-    page=st.radio('Laboratory',['Experiments','Distribution explorer','CLT & sampling','Confidence intervals','Testing & power','Resampling','Sampling bias','Sampling Methods','Regression'],key='page')
+    page=st.radio('Laboratory',['Experiments','Distribution explorer','CLT & sampling','Confidence intervals','Testing & power','Resampling','Sampling bias','Sampling Methods','Regression'],key='page',format_func=lambda x:'Data Collection' if x=='Sampling Methods' else x)
     st.divider()
     st.markdown('**Suggested workflow**\n\n1. Predict the outcome.\n2. Set populations and sample size.\n3. Run a small experiment.\n4. Increase the trials.\n5. Explain the evidence and download it.')
     st.caption('Playback is separate from simulated time. A/B populations use independent random-number streams.')

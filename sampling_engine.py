@@ -66,10 +66,10 @@ class SamplingFrame:
         mu0=self.truth if mu0 is None else float(mu0);method=config['method'];N=self.N
         n=int(config.get('n',30));m=int(config.get('clusters',2));per=int(config.get('per_cluster',5))
         if method not in METHODS:raise ValueError('Unknown sampling method.')
-        if not 2<=n<=N and method not in [CLUSTER,TWO_STAGE]:raise ValueError(f'Choose 2–{N} units.')
+        if not 2<=n<=N and method not in [CLUSTER,TWO_STAGE] and not (method==SYSTEMATIC and 'step' in config):raise ValueError(f'Choose 2–{N} units.')
         if method in [CLUSTER,TWO_STAGE] and not 2<=m<=self.M:raise ValueError(f'Choose 2–{self.M} clusters.')
         if method==TWO_STAGE and per<2:raise ValueError('Use at least two units per selected non-singleton cluster.')
-        indices=[];pis=[];variance=np.nan;df=np.nan;valid=True;notes='';chosen=[]
+        indices=[];pis=[];variance=np.nan;df=np.nan;valid=True;notes='';chosen=[];random_start=np.nan;systematic_step=np.nan
         if method==SRS:
             indices=rng.choice(N,n,replace=False);pis=np.full(n,n/N)
             variance=0. if n==N else (1-n/N)*np.var(self.y[indices],ddof=1)/n;df=n-1
@@ -89,9 +89,17 @@ class SamplingFrame:
             elif order=='Sorted by value':ordered=np.argsort(self.y,kind='stable')
             elif order=='Grouped by stratum':ordered=self.pop.sort_values(['stratum','order']).index.to_numpy()
             else:ordered=self.pop.sort_values('order').index.to_numpy()
-            # Generalized interval N/n with one random start: exact size and equal first-order inclusion.
-            j=int(rng.integers(N));positions=(j+np.arange(n)*N)//n
-            indices=ordered[positions];pis=np.full(n,n/N);valid=False
+            if 'step' in config:
+                k=int(config['step'])
+                if not 1<=k<=N//2:raise ValueError('Choose k between 1 and half the population size.')
+                start=int(rng.integers(k));indices=ordered[start::k];pis=np.full(len(indices),1/k)
+                random_start=start+1;systematic_step=k
+            else:
+                # Retain the fixed-n API for earlier saved runs.
+                j=int(rng.integers(N));positions=(j+np.arange(n)*N)//n
+                indices=ordered[positions];pis=np.full(n,n/N)
+                random_start=int(positions[0])+1;systematic_step=N/n
+            valid=False
             notes='One random-start systematic sample has no general unbiased variance estimator from the sample alone. Working SRS intervals ignore ordering and periodicity.'
         elif method in [CLUSTER,TWO_STAGE]:
             selected=rng.choice(self.M,m,replace=False);totals=[];within=[]
@@ -121,7 +129,7 @@ class SamplingFrame:
                  weighted_ratio=float(np.sum(weights*values)/np.sum(weights)) if np.isfinite(weights).all() else np.nan,
                  standard_error=se,degrees_freedom=df,true_mean=self.truth,estimation_error=estimate-self.truth,
                  confidence=confidence,null_mean=mu0,alpha=alpha,alternative=alternative,design_inference_available=valid,probability_sample=(method!=CONVENIENCE),
-                 selected_clusters=json.dumps(chosen),analysis_note=notes,**interval)
+                 selected_clusters=json.dumps(chosen),analysis_note=notes,random_start=random_start,systematic_step=systematic_step,**interval)
         out['reject']=bool(interval['p_value']<alpha) if np.isfinite(interval['p_value']) else np.nan
         for k,v in working.items():out['working_'+k]=v
         out['working_standard_error']=working_se;out['working_reject']=bool(working['p_value']<alpha)
@@ -139,6 +147,7 @@ def repeat_samples(population,config,repetitions,seed,**inference):
     frame=SamplingFrame(population);method=config['method']
     expected=(config.get('clusters',2)*frame.N/frame.M if method==CLUSTER else
               sum(min(config.get('per_cluster',5),len(g)) for g in frame.clusters.values())/frame.M*config.get('clusters',2) if method==TWO_STAGE else config.get('n',30))
+    if method==SYSTEMATIC and 'step' in config:expected=int(np.ceil(frame.N/config['step']))
     if repetitions*expected>MAX_RECORDED_DRAWS:raise ValueError('Reduce sample size or repetitions (200,000 recorded-unit budget).')
     rows=[];raw=[];count=0
     for i,stream in enumerate(np.random.SeedSequence(seed).spawn(repetitions),1):

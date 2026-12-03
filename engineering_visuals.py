@@ -60,11 +60,11 @@ def scene_html(pop,meta,sample=None):
             items.append('</g>')
         caption='Delivery loads → placement zones · three specimens belong to each load'
     text='Ready to collect a sample' if latest is None else f'Latest collected: {latest.unit_id} · {latest.value:.3f} {meta["units"]}'
-    return f'''<!doctype html><html><head><meta charset="utf-8"><style>body{{margin:0;background:#f1f5f9;font-family:Arial,sans-serif;color:#12263a;border-radius:12px}}.caption{{padding:9px 14px;font-size:13px;font-weight:bold}}svg{{display:block;width:100%;max-height:160px}}.status{{padding:7px 14px;font-size:12px}}.beam{{animation:pulse 1s alternate infinite}}@keyframes pulse{{to{{opacity:.25}}}}@media(prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style></head><body><div class="caption">{html.escape(caption)}</div><svg viewBox="0 0 900 155" role="img" aria-label="{html.escape(caption)}">{''.join(items)}</svg><div class="status">{html.escape(text)}</div></body></html>'''
+    return f'''<!doctype html><html><head><meta charset="utf-8"><style>body{{margin:0;background:#f1f5f9;font-family:Arial,sans-serif;color:#12263a;border-radius:12px}}.caption{{padding:9px 14px;font-size:18px;font-weight:bold}}svg{{display:block;width:100%;max-height:210px}}.status{{padding:7px 14px;font-size:17px}}.beam{{animation:pulse 1s alternate infinite}}@keyframes pulse{{to{{opacity:.25}}}}@media(prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style></head><body><div class="caption">{html.escape(caption)}</div><svg viewBox="0 0 900 155" role="img" aria-label="{html.escape(caption)}">{''.join(items)}</svg><div class="status">{html.escape(text)}</div></body></html>'''
 
 
 def render_scene(pop,meta,sample=None):
-    components.html(scene_html(pop,meta,sample),height=225,scrolling=False)
+    components.html(scene_html(pop,meta,sample),height=290,scrolling=False)
 
 
 def engineering_population_plot(pop,meta,sample=None):
@@ -89,7 +89,7 @@ def engineering_population_plot(pop,meta,sample=None):
         if len(sample):fig.add_trace(go.Scatter(x=sample.x,y=sample.y,mode='markers',name='Collected units',
             marker=dict(symbol='circle-open' if case=='asphalt' else 'square-open',size=12 if case in ['shafts','production_lines'] else 18,color='#f43f5e',line_width=2),
             customdata=sample[['unit_id','value']],hovertemplate='%{customdata[0]}<br>%{customdata[1]:.4f}<extra></extra>'))
-        title={'shafts':'Shaft diameters in wrapped production order','production_lines':'Individual part diameters along five lines','asphalt':'Pavement thickness plan · dashed lines bound paving sublots','concrete':'Slab placement zones colored by delivery outcome'}[case]
+        title={'shafts':'Shaft diameters — cartons of 50 shafts','production_lines':'Individual part diameters along five lines','asphalt':'Pavement thickness plan · dashed lines bound paving sublots','concrete':'Slab placement zones colored by delivery outcome'}[case]
         if case=='asphalt':
             fig.add_hline(y=3.6,line_color='white',line_width=3)
             for boundary in [200,400,600,800,1000]:fig.add_vline(x=boundary,line_dash='dash',line_color='white',line_width=1)
@@ -131,7 +131,7 @@ def engineering_detail_plot(pop,meta,sample=None,group=None):
 
 def render_details(pop,meta,sample=None):
     case=meta['model_parameters']['case'];sample=pop.iloc[:0] if sample is None else sample
-    with st.expander('Engineering detail view',expanded=case in ['pallets','concrete']):
+    with st.expander('Engineering detail view',expanded=False):
         if case=='pallets':
             group=st.selectbox('Pallet to inspect visually',list(pop.cluster.unique()),key='engineering_pallet_view')
             st.caption('This viewer does not choose the sampled pallets. The sampling design still selects them randomly.')
