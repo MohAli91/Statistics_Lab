@@ -1,0 +1,1201 @@
+unit_id,source_row,value,stratum,cluster,x,y,x_label,y_label,order,home_number
+home_energy-0001,1,1107.7871080540988,Detached house,Block 01,1,0,1,Street 1,0,1
+home_energy-0002,2,367.8537689081302,Row house,Block 01,2,0,2,Street 1,1,2
+home_energy-0003,3,611.5230210612866,Detached house,Block 01,3,0,3,Street 1,2,3
+home_energy-0004,4,807.9386598841207,Detached house,Block 01,4,0,4,Street 1,3,4
+home_energy-0005,5,1140.6837073274064,Detached house,Block 01,5,0,5,Street 1,4,5
+home_energy-0006,6,904.1629127121342,Detached house,Block 01,6,0,6,Street 1,5,6
+home_energy-0007,7,467.0153422235471,Apartment,Block 01,7,0,7,Street 1,6,7
+home_energy-0008,8,270.39026569856964,Row house,Block 01,8,0,8,Street 1,7,8
+home_energy-0009,9,447.6963830023963,Row house,Block 01,9,0,9,Street 1,8,9
+home_energy-0010,10,564.1152467639196,Row house,Block 01,10,0,10,Street 1,9,10
+home_energy-0011,11,526.6210961041681,Row house,Block 01,11,0,11,Street 1,10,11
+home_energy-0012,12,275.3962377380483,Row house,Block 01,12,0,12,Street 1,11,12
+home_energy-0013,13,430.0427514556237,Apartment,Block 01,13,0,13,Street 1,12,13
+home_energy-0014,14,538.725545185315,Row house,Block 01,14,0,14,Street 1,13,14
+home_energy-0015,15,268.7192863898932,Apartment,Block 01,15,0,15,Street 1,14,15
+home_energy-0016,16,1075.1875543773851,Detached house,Block 01,16,0,16,Street 1,15,16
+home_energy-0017,17,289.11544521250437,Row house,Block 01,17,0,17,Street 1,16,17
+home_energy-0018,18,265.13097717470146,Apartment,Block 01,18,0,18,Street 1,17,18
+home_energy-0019,19,402.95796646733,Apartment,Block 01,19,0,19,Street 1,18,19
+home_energy-0020,20,345.9929856022012,Apartment,Block 01,20,0,20,Street 1,19,20
+home_energy-0021,21,701.7083199727863,Detached house,Block 01,21,0,21,Street 1,20,21
+home_energy-0022,22,463.8091543112736,Row house,Block 01,22,0,22,Street 1,21,22
+home_energy-0023,23,288.172120112619,Apartment,Block 01,23,0,23,Street 1,22,23
+home_energy-0024,24,400.93253876784644,Apartment,Block 01,24,0,24,Street 1,23,24
+home_energy-0025,25,282.11910833583323,Apartment,Block 01,25,0,25,Street 1,24,25
+home_energy-0026,26,1020.1151743862787,Detached house,Block 02,26,0,26,Street 1,25,26
+home_energy-0027,27,445.04317466510685,Detached house,Block 02,27,0,27,Street 1,26,27
+home_energy-0028,28,778.8365992677009,Row house,Block 02,28,0,28,Street 1,27,28
+home_energy-0029,29,1731.5288258993703,Detached house,Block 02,29,0,29,Street 1,28,29
+home_energy-0030,30,625.6986992973424,Row house,Block 02,30,0,30,Street 1,29,30
+home_energy-0031,31,811.0552882749269,Detached house,Block 02,31,0,31,Street 1,30,31
+home_energy-0032,32,458.7259916825061,Row house,Block 02,32,0,32,Street 1,31,32
+home_energy-0033,33,422.8090770523737,Apartment,Block 02,33,0,33,Street 1,32,33
+home_energy-0034,34,443.156607317385,Row house,Block 02,34,0,34,Street 1,33,34
+home_energy-0035,35,421.3042431884861,Row house,Block 02,35,0,35,Street 1,34,35
+home_energy-0036,36,180.96777854024262,Apartment,Block 02,36,0,36,Street 1,35,36
+home_energy-0037,37,895.2257520935119,Detached house,Block 02,37,0,37,Street 1,36,37
+home_energy-0038,38,314.1097795683671,Apartment,Block 02,38,0,38,Street 1,37,38
+home_energy-0039,39,501.7917305152643,Row house,Block 02,39,0,39,Street 1,38,39
+home_energy-0040,40,342.50880603428243,Apartment,Block 02,40,0,40,Street 1,39,40
+home_energy-0041,41,277.14891250908994,Apartment,Block 02,1,1,1,Street 2,40,41
+home_energy-0042,42,362.5620971536516,Apartment,Block 02,2,1,2,Street 2,41,42
+home_energy-0043,43,602.0357487197947,Detached house,Block 02,3,1,3,Street 2,42,43
+home_energy-0044,44,804.0621050450346,Detached house,Block 02,4,1,4,Street 2,43,44
+home_energy-0045,45,764.9942162500078,Detached house,Block 02,5,1,5,Street 2,44,45
+home_energy-0046,46,498.6002761016344,Detached house,Block 02,6,1,6,Street 2,45,46
+home_energy-0047,47,578.6525828721532,Detached house,Block 02,7,1,7,Street 2,46,47
+home_energy-0048,48,450.8920574517678,Row house,Block 02,8,1,8,Street 2,47,48
+home_energy-0049,49,289.531527221971,Apartment,Block 02,9,1,9,Street 2,48,49
+home_energy-0050,50,370.4616524451123,Apartment,Block 02,10,1,10,Street 2,49,50
+home_energy-0051,51,245.13338795383393,Apartment,Block 03,11,1,11,Street 2,50,51
+home_energy-0052,52,661.9930677917093,Detached house,Block 03,12,1,12,Street 2,51,52
+home_energy-0053,53,384.7685537013476,Row house,Block 03,13,1,13,Street 2,52,53
+home_energy-0054,54,199.9855457331266,Row house,Block 03,14,1,14,Street 2,53,54
+home_energy-0055,55,419.1659218676701,Row house,Block 03,15,1,15,Street 2,54,55
+home_energy-0056,56,215.00246865736787,Apartment,Block 03,16,1,16,Street 2,55,56
+home_energy-0057,57,414.60738156545324,Row house,Block 03,17,1,17,Street 2,56,57
+home_energy-0058,58,345.6622438879907,Row house,Block 03,18,1,18,Street 2,57,58
+home_energy-0059,59,336.9732386704309,Apartment,Block 03,19,1,19,Street 2,58,59
+home_energy-0060,60,663.036220749541,Detached house,Block 03,20,1,20,Street 2,59,60
+home_energy-0061,61,342.3322935771232,Apartment,Block 03,21,1,21,Street 2,60,61
+home_energy-0062,62,849.8171959448765,Detached house,Block 03,22,1,22,Street 2,61,62
+home_energy-0063,63,366.97480811598655,Row house,Block 03,23,1,23,Street 2,62,63
+home_energy-0064,64,555.4994424297464,Row house,Block 03,24,1,24,Street 2,63,64
+home_energy-0065,65,296.462634074902,Apartment,Block 03,25,1,25,Street 2,64,65
+home_energy-0066,66,316.68293488715176,Row house,Block 03,26,1,26,Street 2,65,66
+home_energy-0067,67,649.2459544043329,Detached house,Block 03,27,1,27,Street 2,66,67
+home_energy-0068,68,284.7242920079463,Apartment,Block 03,28,1,28,Street 2,67,68
+home_energy-0069,69,636.6760385355952,Row house,Block 03,29,1,29,Street 2,68,69
+home_energy-0070,70,249.31833464931077,Apartment,Block 03,30,1,30,Street 2,69,70
+home_energy-0071,71,696.8324489308568,Row house,Block 03,31,1,31,Street 2,70,71
+home_energy-0072,72,348.7182408451094,Apartment,Block 03,32,1,32,Street 2,71,72
+home_energy-0073,73,146.79296714508968,Apartment,Block 03,33,1,33,Street 2,72,73
+home_energy-0074,74,318.8155926927595,Row house,Block 03,34,1,34,Street 2,73,74
+home_energy-0075,75,518.6607489138563,Row house,Block 03,35,1,35,Street 2,74,75
+home_energy-0076,76,603.7820333770576,Detached house,Block 04,36,1,36,Street 2,75,76
+home_energy-0077,77,443.796041459701,Apartment,Block 04,37,1,37,Street 2,76,77
+home_energy-0078,78,582.4800835629677,Apartment,Block 04,38,1,38,Street 2,77,78
+home_energy-0079,79,557.8259897385135,Row house,Block 04,39,1,39,Street 2,78,79
+home_energy-0080,80,922.2379351380443,Row house,Block 04,40,1,40,Street 2,79,80
+home_energy-0081,81,1389.9094600045244,Detached house,Block 04,1,2,1,Street 3,80,81
+home_energy-0082,82,918.6552046517166,Detached house,Block 04,2,2,2,Street 3,81,82
+home_energy-0083,83,598.5365605142504,Row house,Block 04,3,2,3,Street 3,82,83
+home_energy-0084,84,986.5214577305866,Detached house,Block 04,4,2,4,Street 3,83,84
+home_energy-0085,85,690.8784097321841,Row house,Block 04,5,2,5,Street 3,84,85
+home_energy-0086,86,241.1147227397691,Apartment,Block 04,6,2,6,Street 3,85,86
+home_energy-0087,87,578.8367009811922,Row house,Block 04,7,2,7,Street 3,86,87
+home_energy-0088,88,565.5717982122651,Detached house,Block 04,8,2,8,Street 3,87,88
+home_energy-0089,89,545.0924872973543,Row house,Block 04,9,2,9,Street 3,88,89
+home_energy-0090,90,360.2105510561446,Apartment,Block 04,10,2,10,Street 3,89,90
+home_energy-0091,91,223.0244712845199,Apartment,Block 04,11,2,11,Street 3,90,91
+home_energy-0092,92,263.3408578581449,Apartment,Block 04,12,2,12,Street 3,91,92
+home_energy-0093,93,829.1379638066576,Detached house,Block 04,13,2,13,Street 3,92,93
+home_energy-0094,94,1155.8588980408451,Row house,Block 04,14,2,14,Street 3,93,94
+home_energy-0095,95,398.8057296841216,Row house,Block 04,15,2,15,Street 3,94,95
+home_energy-0096,96,627.5737258612272,Row house,Block 04,16,2,16,Street 3,95,96
+home_energy-0097,97,462.40012394211556,Row house,Block 04,17,2,17,Street 3,96,97
+home_energy-0098,98,834.8906137481775,Detached house,Block 04,18,2,18,Street 3,97,98
+home_energy-0099,99,1255.5966933092013,Detached house,Block 04,19,2,19,Street 3,98,99
+home_energy-0100,100,1025.5208856203794,Detached house,Block 04,20,2,20,Street 3,99,100
+home_energy-0101,101,636.8163644204498,Row house,Block 05,21,2,21,Street 3,100,101
+home_energy-0102,102,648.9627844832921,Row house,Block 05,22,2,22,Street 3,101,102
+home_energy-0103,103,423.86394043349657,Apartment,Block 05,23,2,23,Street 3,102,103
+home_energy-0104,104,452.8657493086708,Detached house,Block 05,24,2,24,Street 3,103,104
+home_energy-0105,105,400.44502700437687,Apartment,Block 05,25,2,25,Street 3,104,105
+home_energy-0106,106,546.3294918149593,Row house,Block 05,26,2,26,Street 3,105,106
+home_energy-0107,107,631.4274811982167,Row house,Block 05,27,2,27,Street 3,106,107
+home_energy-0108,108,458.36953499403876,Apartment,Block 05,28,2,28,Street 3,107,108
+home_energy-0109,109,634.886723074959,Row house,Block 05,29,2,29,Street 3,108,109
+home_energy-0110,110,689.4321287499641,Row house,Block 05,30,2,30,Street 3,109,110
+home_energy-0111,111,250.96792902999437,Apartment,Block 05,31,2,31,Street 3,110,111
+home_energy-0112,112,641.0386850965403,Row house,Block 05,32,2,32,Street 3,111,112
+home_energy-0113,113,542.3800335093825,Row house,Block 05,33,2,33,Street 3,112,113
+home_energy-0114,114,546.0987418836569,Row house,Block 05,34,2,34,Street 3,113,114
+home_energy-0115,115,1279.3484982349964,Detached house,Block 05,35,2,35,Street 3,114,115
+home_energy-0116,116,748.0460529249967,Detached house,Block 05,36,2,36,Street 3,115,116
+home_energy-0117,117,292.00793170435884,Apartment,Block 05,37,2,37,Street 3,116,117
+home_energy-0118,118,240.49330514357106,Apartment,Block 05,38,2,38,Street 3,117,118
+home_energy-0119,119,792.6529578735995,Detached house,Block 05,39,2,39,Street 3,118,119
+home_energy-0120,120,1194.247668369608,Detached house,Block 05,40,2,40,Street 3,119,120
+home_energy-0121,121,525.1736320138016,Detached house,Block 05,1,3,1,Street 4,120,121
+home_energy-0122,122,933.9577747759681,Detached house,Block 05,2,3,2,Street 4,121,122
+home_energy-0123,123,405.1418686031582,Detached house,Block 05,3,3,3,Street 4,122,123
+home_energy-0124,124,455.6250085763685,Row house,Block 05,4,3,4,Street 4,123,124
+home_energy-0125,125,406.67331968546597,Apartment,Block 05,5,3,5,Street 4,124,125
+home_energy-0126,126,671.4661819244425,Detached house,Block 06,6,3,6,Street 4,125,126
+home_energy-0127,127,550.2765553888748,Detached house,Block 06,7,3,7,Street 4,126,127
+home_energy-0128,128,290.9810741448245,Apartment,Block 06,8,3,8,Street 4,127,128
+home_energy-0129,129,1061.8459994552384,Detached house,Block 06,9,3,9,Street 4,128,129
+home_energy-0130,130,798.9465386060878,Row house,Block 06,10,3,10,Street 4,129,130
+home_energy-0131,131,1242.2689352182708,Detached house,Block 06,11,3,11,Street 4,130,131
+home_energy-0132,132,968.4706373933025,Detached house,Block 06,12,3,12,Street 4,131,132
+home_energy-0133,133,879.3696860457621,Detached house,Block 06,13,3,13,Street 4,132,133
+home_energy-0134,134,436.80195400168986,Apartment,Block 06,14,3,14,Street 4,133,134
+home_energy-0135,135,229.70980499522568,Apartment,Block 06,15,3,15,Street 4,134,135
+home_energy-0136,136,590.0874868933191,Detached house,Block 06,16,3,16,Street 4,135,136
+home_energy-0137,137,1162.6979489628984,Detached house,Block 06,17,3,17,Street 4,136,137
+home_energy-0138,138,660.2347904917541,Row house,Block 06,18,3,18,Street 4,137,138
+home_energy-0139,139,422.5268754349796,Apartment,Block 06,19,3,19,Street 4,138,139
+home_energy-0140,140,347.33028151137313,Apartment,Block 06,20,3,20,Street 4,139,140
+home_energy-0141,141,253.71965596667775,Apartment,Block 06,21,3,21,Street 4,140,141
+home_energy-0142,142,570.7783446962852,Detached house,Block 06,22,3,22,Street 4,141,142
+home_energy-0143,143,1045.7040537227856,Detached house,Block 06,23,3,23,Street 4,142,143
+home_energy-0144,144,706.6683872559366,Row house,Block 06,24,3,24,Street 4,143,144
+home_energy-0145,145,232.19707235767183,Apartment,Block 06,25,3,25,Street 4,144,145
+home_energy-0146,146,260.3102461025264,Apartment,Block 06,26,3,26,Street 4,145,146
+home_energy-0147,147,765.2202151716727,Detached house,Block 06,27,3,27,Street 4,146,147
+home_energy-0148,148,663.8823048598929,Row house,Block 06,28,3,28,Street 4,147,148
+home_energy-0149,149,293.40880521341995,Apartment,Block 06,29,3,29,Street 4,148,149
+home_energy-0150,150,251.65534113586563,Apartment,Block 06,30,3,30,Street 4,149,150
+home_energy-0151,151,1059.5155959972756,Detached house,Block 07,31,3,31,Street 4,150,151
+home_energy-0152,152,942.2055974713941,Detached house,Block 07,32,3,32,Street 4,151,152
+home_energy-0153,153,639.5499483784802,Detached house,Block 07,33,3,33,Street 4,152,153
+home_energy-0154,154,266.1159079499112,Apartment,Block 07,34,3,34,Street 4,153,154
+home_energy-0155,155,1098.866257154487,Detached house,Block 07,35,3,35,Street 4,154,155
+home_energy-0156,156,347.04723704761653,Row house,Block 07,36,3,36,Street 4,155,156
+home_energy-0157,157,721.3891042924341,Detached house,Block 07,37,3,37,Street 4,156,157
+home_energy-0158,158,901.2959721959184,Detached house,Block 07,38,3,38,Street 4,157,158
+home_energy-0159,159,827.4571084259467,Detached house,Block 07,39,3,39,Street 4,158,159
+home_energy-0160,160,428.6165288592327,Apartment,Block 07,40,3,40,Street 4,159,160
+home_energy-0161,161,194.11177253659844,Apartment,Block 07,1,4,1,Street 5,160,161
+home_energy-0162,162,512.3489955191318,Row house,Block 07,2,4,2,Street 5,161,162
+home_energy-0163,163,862.1161537509226,Detached house,Block 07,3,4,3,Street 5,162,163
+home_energy-0164,164,563.2943616058384,Row house,Block 07,4,4,4,Street 5,163,164
+home_energy-0165,165,605.9500199218948,Row house,Block 07,5,4,5,Street 5,164,165
+home_energy-0166,166,555.0072998741667,Detached house,Block 07,6,4,6,Street 5,165,166
+home_energy-0167,167,1215.1039351387908,Detached house,Block 07,7,4,7,Street 5,166,167
+home_energy-0168,168,902.5772674598704,Detached house,Block 07,8,4,8,Street 5,167,168
+home_energy-0169,169,383.7254168301162,Apartment,Block 07,9,4,9,Street 5,168,169
+home_energy-0170,170,662.4742778793465,Detached house,Block 07,10,4,10,Street 5,169,170
+home_energy-0171,171,538.0483171855991,Row house,Block 07,11,4,11,Street 5,170,171
+home_energy-0172,172,1174.0090370856449,Detached house,Block 07,12,4,12,Street 5,171,172
+home_energy-0173,173,507.33396731181386,Row house,Block 07,13,4,13,Street 5,172,173
+home_energy-0174,174,540.4113265042344,Row house,Block 07,14,4,14,Street 5,173,174
+home_energy-0175,175,560.4489629103454,Row house,Block 07,15,4,15,Street 5,174,175
+home_energy-0176,176,513.2185845950818,Detached house,Block 08,16,4,16,Street 5,175,176
+home_energy-0177,177,327.51989023441996,Apartment,Block 08,17,4,17,Street 5,176,177
+home_energy-0178,178,667.2780119701831,Row house,Block 08,18,4,18,Street 5,177,178
+home_energy-0179,179,723.4679432697135,Detached house,Block 08,19,4,19,Street 5,178,179
+home_energy-0180,180,535.205634353912,Row house,Block 08,20,4,20,Street 5,179,180
+home_energy-0181,181,829.4772044641961,Detached house,Block 08,21,4,21,Street 5,180,181
+home_energy-0182,182,337.4166807553683,Row house,Block 08,22,4,22,Street 5,181,182
+home_energy-0183,183,1066.2597277086986,Detached house,Block 08,23,4,23,Street 5,182,183
+home_energy-0184,184,361.07604348610823,Row house,Block 08,24,4,24,Street 5,183,184
+home_energy-0185,185,391.55150845314904,Apartment,Block 08,25,4,25,Street 5,184,185
+home_energy-0186,186,520.7253963693423,Row house,Block 08,26,4,26,Street 5,185,186
+home_energy-0187,187,311.36925881114297,Apartment,Block 08,27,4,27,Street 5,186,187
+home_energy-0188,188,351.9013672583683,Apartment,Block 08,28,4,28,Street 5,187,188
+home_energy-0189,189,432.43003991150306,Apartment,Block 08,29,4,29,Street 5,188,189
+home_energy-0190,190,691.8295054372137,Row house,Block 08,30,4,30,Street 5,189,190
+home_energy-0191,191,476.3721667405053,Row house,Block 08,31,4,31,Street 5,190,191
+home_energy-0192,192,328.31633784301823,Apartment,Block 08,32,4,32,Street 5,191,192
+home_energy-0193,193,418.83334200571755,Row house,Block 08,33,4,33,Street 5,192,193
+home_energy-0194,194,349.62185841220486,Row house,Block 08,34,4,34,Street 5,193,194
+home_energy-0195,195,720.9599802670576,Row house,Block 08,35,4,35,Street 5,194,195
+home_energy-0196,196,248.17665549190798,Apartment,Block 08,36,4,36,Street 5,195,196
+home_energy-0197,197,276.6426462595991,Apartment,Block 08,37,4,37,Street 5,196,197
+home_energy-0198,198,607.3608359916482,Row house,Block 08,38,4,38,Street 5,197,198
+home_energy-0199,199,361.76486590907473,Row house,Block 08,39,4,39,Street 5,198,199
+home_energy-0200,200,967.4353566513425,Detached house,Block 08,40,4,40,Street 5,199,200
+home_energy-0201,201,614.2158195887192,Detached house,Block 09,1,5,1,Street 6,200,201
+home_energy-0202,202,562.5845692334816,Detached house,Block 09,2,5,2,Street 6,201,202
+home_energy-0203,203,430.071746249842,Row house,Block 09,3,5,3,Street 6,202,203
+home_energy-0204,204,396.5633308855903,Row house,Block 09,4,5,4,Street 6,203,204
+home_energy-0205,205,549.4782003837137,Row house,Block 09,5,5,5,Street 6,204,205
+home_energy-0206,206,498.502012472721,Apartment,Block 09,6,5,6,Street 6,205,206
+home_energy-0207,207,398.76985005138675,Apartment,Block 09,7,5,7,Street 6,206,207
+home_energy-0208,208,374.52140641506594,Apartment,Block 09,8,5,8,Street 6,207,208
+home_energy-0209,209,425.6247834130668,Row house,Block 09,9,5,9,Street 6,208,209
+home_energy-0210,210,476.1879312900896,Row house,Block 09,10,5,10,Street 6,209,210
+home_energy-0211,211,526.2953252617023,Row house,Block 09,11,5,11,Street 6,210,211
+home_energy-0212,212,318.43041665985635,Apartment,Block 09,12,5,12,Street 6,211,212
+home_energy-0213,213,531.40891777438,Row house,Block 09,13,5,13,Street 6,212,213
+home_energy-0214,214,548.3608054070249,Detached house,Block 09,14,5,14,Street 6,213,214
+home_energy-0215,215,862.6221249472186,Row house,Block 09,15,5,15,Street 6,214,215
+home_energy-0216,216,215.92539305784842,Apartment,Block 09,16,5,16,Street 6,215,216
+home_energy-0217,217,748.4322944364106,Detached house,Block 09,17,5,17,Street 6,216,217
+home_energy-0218,218,412.4514949070552,Apartment,Block 09,18,5,18,Street 6,217,218
+home_energy-0219,219,257.19067231466755,Apartment,Block 09,19,5,19,Street 6,218,219
+home_energy-0220,220,692.4443324662476,Row house,Block 09,20,5,20,Street 6,219,220
+home_energy-0221,221,330.78004239577973,Row house,Block 09,21,5,21,Street 6,220,221
+home_energy-0222,222,624.3453304623469,Detached house,Block 09,22,5,22,Street 6,221,222
+home_energy-0223,223,385.29384776533783,Detached house,Block 09,23,5,23,Street 6,222,223
+home_energy-0224,224,687.9319253979688,Row house,Block 09,24,5,24,Street 6,223,224
+home_energy-0225,225,352.4750376412413,Row house,Block 09,25,5,25,Street 6,224,225
+home_energy-0226,226,261.6826137026656,Apartment,Block 10,26,5,26,Street 6,225,226
+home_energy-0227,227,405.02720081606947,Apartment,Block 10,27,5,27,Street 6,226,227
+home_energy-0228,228,356.6711517885876,Apartment,Block 10,28,5,28,Street 6,227,228
+home_energy-0229,229,1074.6253108749222,Detached house,Block 10,29,5,29,Street 6,228,229
+home_energy-0230,230,613.4166091776,Row house,Block 10,30,5,30,Street 6,229,230
+home_energy-0231,231,419.8573999233205,Apartment,Block 10,31,5,31,Street 6,230,231
+home_energy-0232,232,675.5111224818284,Detached house,Block 10,32,5,32,Street 6,231,232
+home_energy-0233,233,313.06934763180584,Apartment,Block 10,33,5,33,Street 6,232,233
+home_energy-0234,234,629.9086103311059,Row house,Block 10,34,5,34,Street 6,233,234
+home_energy-0235,235,977.3854124610872,Detached house,Block 10,35,5,35,Street 6,234,235
+home_energy-0236,236,670.1192953554843,Row house,Block 10,36,5,36,Street 6,235,236
+home_energy-0237,237,400.9868107690608,Row house,Block 10,37,5,37,Street 6,236,237
+home_energy-0238,238,363.1308948770659,Row house,Block 10,38,5,38,Street 6,237,238
+home_energy-0239,239,220.33322980319377,Apartment,Block 10,39,5,39,Street 6,238,239
+home_energy-0240,240,437.70120108279536,Row house,Block 10,40,5,40,Street 6,239,240
+home_energy-0241,241,311.42787483250703,Apartment,Block 10,1,6,1,Street 7,240,241
+home_energy-0242,242,224.41797992989692,Apartment,Block 10,2,6,2,Street 7,241,242
+home_energy-0243,243,303.7617833982375,Apartment,Block 10,3,6,3,Street 7,242,243
+home_energy-0244,244,609.6060223849115,Row house,Block 10,4,6,4,Street 7,243,244
+home_energy-0245,245,1048.7637878992375,Detached house,Block 10,5,6,5,Street 7,244,245
+home_energy-0246,246,653.606401854683,Detached house,Block 10,6,6,6,Street 7,245,246
+home_energy-0247,247,380.58972998967647,Apartment,Block 10,7,6,7,Street 7,246,247
+home_energy-0248,248,343.9308852094219,Row house,Block 10,8,6,8,Street 7,247,248
+home_energy-0249,249,263.3070239433069,Apartment,Block 10,9,6,9,Street 7,248,249
+home_energy-0250,250,520.750822837573,Row house,Block 10,10,6,10,Street 7,249,250
+home_energy-0251,251,705.9286147881745,Detached house,Block 11,11,6,11,Street 7,250,251
+home_energy-0252,252,678.3084517545818,Detached house,Block 11,12,6,12,Street 7,251,252
+home_energy-0253,253,600.8515351285606,Row house,Block 11,13,6,13,Street 7,252,253
+home_energy-0254,254,262.0443025251721,Apartment,Block 11,14,6,14,Street 7,253,254
+home_energy-0255,255,573.0938499106627,Row house,Block 11,15,6,15,Street 7,254,255
+home_energy-0256,256,341.5940912014439,Apartment,Block 11,16,6,16,Street 7,255,256
+home_energy-0257,257,645.6568857072662,Row house,Block 11,17,6,17,Street 7,256,257
+home_energy-0258,258,1074.2072583929562,Detached house,Block 11,18,6,18,Street 7,257,258
+home_energy-0259,259,576.8052544773936,Row house,Block 11,19,6,19,Street 7,258,259
+home_energy-0260,260,477.4120746646497,Row house,Block 11,20,6,20,Street 7,259,260
+home_energy-0261,261,477.08553553188244,Apartment,Block 11,21,6,21,Street 7,260,261
+home_energy-0262,262,908.3216644506706,Detached house,Block 11,22,6,22,Street 7,261,262
+home_energy-0263,263,657.506138050547,Detached house,Block 11,23,6,23,Street 7,262,263
+home_energy-0264,264,583.381283353277,Row house,Block 11,24,6,24,Street 7,263,264
+home_energy-0265,265,293.33204052580777,Apartment,Block 11,25,6,25,Street 7,264,265
+home_energy-0266,266,259.6934542387823,Row house,Block 11,26,6,26,Street 7,265,266
+home_energy-0267,267,642.0182156676104,Detached house,Block 11,27,6,27,Street 7,266,267
+home_energy-0268,268,494.3660083710471,Row house,Block 11,28,6,28,Street 7,267,268
+home_energy-0269,269,482.7767223529415,Row house,Block 11,29,6,29,Street 7,268,269
+home_energy-0270,270,222.17535398602388,Apartment,Block 11,30,6,30,Street 7,269,270
+home_energy-0271,271,317.3480974571115,Apartment,Block 11,31,6,31,Street 7,270,271
+home_energy-0272,272,400.5823287700213,Apartment,Block 11,32,6,32,Street 7,271,272
+home_energy-0273,273,393.42906264463807,Row house,Block 11,33,6,33,Street 7,272,273
+home_energy-0274,274,380.63852460133586,Apartment,Block 11,34,6,34,Street 7,273,274
+home_energy-0275,275,191.87644241635854,Apartment,Block 11,35,6,35,Street 7,274,275
+home_energy-0276,276,975.665891219054,Detached house,Block 12,36,6,36,Street 7,275,276
+home_energy-0277,277,707.4203802851584,Detached house,Block 12,37,6,37,Street 7,276,277
+home_energy-0278,278,560.8656749112885,Detached house,Block 12,38,6,38,Street 7,277,278
+home_energy-0279,279,756.4013185614604,Row house,Block 12,39,6,39,Street 7,278,279
+home_energy-0280,280,963.6130156471079,Detached house,Block 12,40,6,40,Street 7,279,280
+home_energy-0281,281,1114.1425597862224,Detached house,Block 12,1,7,1,Street 8,280,281
+home_energy-0282,282,378.670532926692,Apartment,Block 12,2,7,2,Street 8,281,282
+home_energy-0283,283,382.84765728628054,Apartment,Block 12,3,7,3,Street 8,282,283
+home_energy-0284,284,483.1977641467229,Row house,Block 12,4,7,4,Street 8,283,284
+home_energy-0285,285,391.4924374572311,Apartment,Block 12,5,7,5,Street 8,284,285
+home_energy-0286,286,336.376950761257,Apartment,Block 12,6,7,6,Street 8,285,286
+home_energy-0287,287,447.5575991394056,Row house,Block 12,7,7,7,Street 8,286,287
+home_energy-0288,288,791.4701010688601,Detached house,Block 12,8,7,8,Street 8,287,288
+home_energy-0289,289,235.3767620283356,Apartment,Block 12,9,7,9,Street 8,288,289
+home_energy-0290,290,830.9273355437799,Detached house,Block 12,10,7,10,Street 8,289,290
+home_energy-0291,291,955.1822619060281,Detached house,Block 12,11,7,11,Street 8,290,291
+home_energy-0292,292,562.3360733905251,Row house,Block 12,12,7,12,Street 8,291,292
+home_energy-0293,293,408.53968658822293,Apartment,Block 12,13,7,13,Street 8,292,293
+home_energy-0294,294,762.9512592742589,Detached house,Block 12,14,7,14,Street 8,293,294
+home_energy-0295,295,348.14290776908547,Apartment,Block 12,15,7,15,Street 8,294,295
+home_energy-0296,296,546.3051848045131,Row house,Block 12,16,7,16,Street 8,295,296
+home_energy-0297,297,613.4531574562341,Apartment,Block 12,17,7,17,Street 8,296,297
+home_energy-0298,298,567.6003125413432,Detached house,Block 12,18,7,18,Street 8,297,298
+home_energy-0299,299,989.8644653934118,Row house,Block 12,19,7,19,Street 8,298,299
+home_energy-0300,300,673.571817663802,Detached house,Block 12,20,7,20,Street 8,299,300
+home_energy-0301,301,462.58806396903867,Row house,Block 13,21,7,21,Street 8,300,301
+home_energy-0302,302,353.53729014890735,Apartment,Block 13,22,7,22,Street 8,301,302
+home_energy-0303,303,939.523544897165,Detached house,Block 13,23,7,23,Street 8,302,303
+home_energy-0304,304,507.3521710927418,Row house,Block 13,24,7,24,Street 8,303,304
+home_energy-0305,305,546.4968501355693,Row house,Block 13,25,7,25,Street 8,304,305
+home_energy-0306,306,1197.235970749201,Detached house,Block 13,26,7,26,Street 8,305,306
+home_energy-0307,307,1715.638809570475,Detached house,Block 13,27,7,27,Street 8,306,307
+home_energy-0308,308,893.6900008688787,Detached house,Block 13,28,7,28,Street 8,307,308
+home_energy-0309,309,973.4504648043193,Detached house,Block 13,29,7,29,Street 8,308,309
+home_energy-0310,310,497.080424259117,Row house,Block 13,30,7,30,Street 8,309,310
+home_energy-0311,311,839.0681019898219,Row house,Block 13,31,7,31,Street 8,310,311
+home_energy-0312,312,765.1459699646753,Detached house,Block 13,32,7,32,Street 8,311,312
+home_energy-0313,313,379.1547369979007,Apartment,Block 13,33,7,33,Street 8,312,313
+home_energy-0314,314,580.1617725894512,Detached house,Block 13,34,7,34,Street 8,313,314
+home_energy-0315,315,147.81933385632163,Apartment,Block 13,35,7,35,Street 8,314,315
+home_energy-0316,316,640.1464684756257,Apartment,Block 13,36,7,36,Street 8,315,316
+home_energy-0317,317,447.79764054577333,Apartment,Block 13,37,7,37,Street 8,316,317
+home_energy-0318,318,673.0035783498756,Row house,Block 13,38,7,38,Street 8,317,318
+home_energy-0319,319,247.31228782922125,Apartment,Block 13,39,7,39,Street 8,318,319
+home_energy-0320,320,200.9976558187887,Apartment,Block 13,40,7,40,Street 8,319,320
+home_energy-0321,321,303.9826510375204,Apartment,Block 13,1,8,1,Street 9,320,321
+home_energy-0322,322,820.4777505343459,Detached house,Block 13,2,8,2,Street 9,321,322
+home_energy-0323,323,981.7132354865164,Detached house,Block 13,3,8,3,Street 9,322,323
+home_energy-0324,324,795.09104574426,Detached house,Block 13,4,8,4,Street 9,323,324
+home_energy-0325,325,1159.1583433284281,Detached house,Block 13,5,8,5,Street 9,324,325
+home_energy-0326,326,876.7384474492644,Detached house,Block 14,6,8,6,Street 9,325,326
+home_energy-0327,327,867.0425847218575,Detached house,Block 14,7,8,7,Street 9,326,327
+home_energy-0328,328,459.9047357697527,Apartment,Block 14,8,8,8,Street 9,327,328
+home_energy-0329,329,267.133899188154,Apartment,Block 14,9,8,9,Street 9,328,329
+home_energy-0330,330,886.7687061529493,Detached house,Block 14,10,8,10,Street 9,329,330
+home_energy-0331,331,276.23616747010294,Apartment,Block 14,11,8,11,Street 9,330,331
+home_energy-0332,332,266.59362092535565,Apartment,Block 14,12,8,12,Street 9,331,332
+home_energy-0333,333,510.3198055173649,Apartment,Block 14,13,8,13,Street 9,332,333
+home_energy-0334,334,708.054822687262,Row house,Block 14,14,8,14,Street 9,333,334
+home_energy-0335,335,381.98583806650686,Apartment,Block 14,15,8,15,Street 9,334,335
+home_energy-0336,336,480.5406898375186,Apartment,Block 14,16,8,16,Street 9,335,336
+home_energy-0337,337,572.4980109572108,Row house,Block 14,17,8,17,Street 9,336,337
+home_energy-0338,338,487.0057927401293,Apartment,Block 14,18,8,18,Street 9,337,338
+home_energy-0339,339,398.5525388995691,Row house,Block 14,19,8,19,Street 9,338,339
+home_energy-0340,340,758.2841068232162,Detached house,Block 14,20,8,20,Street 9,339,340
+home_energy-0341,341,574.1699499629644,Row house,Block 14,21,8,21,Street 9,340,341
+home_energy-0342,342,241.97549828160317,Apartment,Block 14,22,8,22,Street 9,341,342
+home_energy-0343,343,649.1093398173713,Detached house,Block 14,23,8,23,Street 9,342,343
+home_energy-0344,344,225.8014305036293,Apartment,Block 14,24,8,24,Street 9,343,344
+home_energy-0345,345,626.9643699274088,Row house,Block 14,25,8,25,Street 9,344,345
+home_energy-0346,346,284.4856097930528,Apartment,Block 14,26,8,26,Street 9,345,346
+home_energy-0347,347,555.5985236426354,Row house,Block 14,27,8,27,Street 9,346,347
+home_energy-0348,348,926.168594032885,Detached house,Block 14,28,8,28,Street 9,347,348
+home_energy-0349,349,311.574678780922,Apartment,Block 14,29,8,29,Street 9,348,349
+home_energy-0350,350,328.77770445862404,Apartment,Block 14,30,8,30,Street 9,349,350
+home_energy-0351,351,348.61102944773774,Apartment,Block 15,31,8,31,Street 9,350,351
+home_energy-0352,352,596.6277274651939,Row house,Block 15,32,8,32,Street 9,351,352
+home_energy-0353,353,782.8176898829965,Row house,Block 15,33,8,33,Street 9,352,353
+home_energy-0354,354,241.7617902880701,Apartment,Block 15,34,8,34,Street 9,353,354
+home_energy-0355,355,834.9452531166967,Detached house,Block 15,35,8,35,Street 9,354,355
+home_energy-0356,356,368.8875301782988,Row house,Block 15,36,8,36,Street 9,355,356
+home_energy-0357,357,513.952139562572,Apartment,Block 15,37,8,37,Street 9,356,357
+home_energy-0358,358,194.77791681018985,Apartment,Block 15,38,8,38,Street 9,357,358
+home_energy-0359,359,552.6758243307358,Row house,Block 15,39,8,39,Street 9,358,359
+home_energy-0360,360,465.0951725969936,Row house,Block 15,40,8,40,Street 9,359,360
+home_energy-0361,361,443.8762060213485,Row house,Block 15,1,9,1,Street 10,360,361
+home_energy-0362,362,1004.1712467768266,Detached house,Block 15,2,9,2,Street 10,361,362
+home_energy-0363,363,615.4935007524036,Row house,Block 15,3,9,3,Street 10,362,363
+home_energy-0364,364,252.2412343923201,Apartment,Block 15,4,9,4,Street 10,363,364
+home_energy-0365,365,603.1497649696158,Row house,Block 15,5,9,5,Street 10,364,365
+home_energy-0366,366,572.6153935403946,Row house,Block 15,6,9,6,Street 10,365,366
+home_energy-0367,367,651.9641705083709,Detached house,Block 15,7,9,7,Street 10,366,367
+home_energy-0368,368,341.7580651116698,Row house,Block 15,8,9,8,Street 10,367,368
+home_energy-0369,369,1026.7101954623745,Detached house,Block 15,9,9,9,Street 10,368,369
+home_energy-0370,370,410.8665188606113,Apartment,Block 15,10,9,10,Street 10,369,370
+home_energy-0371,371,946.7286662001305,Detached house,Block 15,11,9,11,Street 10,370,371
+home_energy-0372,372,449.6956763346372,Row house,Block 15,12,9,12,Street 10,371,372
+home_energy-0373,373,1161.7097762372346,Detached house,Block 15,13,9,13,Street 10,372,373
+home_energy-0374,374,1452.53873159649,Row house,Block 15,14,9,14,Street 10,373,374
+home_energy-0375,375,550.6178523746994,Row house,Block 15,15,9,15,Street 10,374,375
+home_energy-0376,376,568.3664612092842,Row house,Block 16,16,9,16,Street 10,375,376
+home_energy-0377,377,242.71137505291702,Apartment,Block 16,17,9,17,Street 10,376,377
+home_energy-0378,378,382.3759367920579,Row house,Block 16,18,9,18,Street 10,377,378
+home_energy-0379,379,1261.3039006356648,Detached house,Block 16,19,9,19,Street 10,378,379
+home_energy-0380,380,950.7029633225545,Row house,Block 16,20,9,20,Street 10,379,380
+home_energy-0381,381,450.7137022267783,Row house,Block 16,21,9,21,Street 10,380,381
+home_energy-0382,382,254.05160814892082,Apartment,Block 16,22,9,22,Street 10,381,382
+home_energy-0383,383,234.70085294841542,Apartment,Block 16,23,9,23,Street 10,382,383
+home_energy-0384,384,404.2999289054457,Row house,Block 16,24,9,24,Street 10,383,384
+home_energy-0385,385,491.9179793671522,Row house,Block 16,25,9,25,Street 10,384,385
+home_energy-0386,386,516.7394540834598,Detached house,Block 16,26,9,26,Street 10,385,386
+home_energy-0387,387,392.0317987516525,Row house,Block 16,27,9,27,Street 10,386,387
+home_energy-0388,388,407.66333187492893,Apartment,Block 16,28,9,28,Street 10,387,388
+home_energy-0389,389,710.7596858115827,Detached house,Block 16,29,9,29,Street 10,388,389
+home_energy-0390,390,243.71779042830119,Apartment,Block 16,30,9,30,Street 10,389,390
+home_energy-0391,391,340.6150955626555,Row house,Block 16,31,9,31,Street 10,390,391
+home_energy-0392,392,422.14412123455185,Apartment,Block 16,32,9,32,Street 10,391,392
+home_energy-0393,393,353.3228645471912,Row house,Block 16,33,9,33,Street 10,392,393
+home_energy-0394,394,294.17830535059943,Apartment,Block 16,34,9,34,Street 10,393,394
+home_energy-0395,395,1003.7469313853891,Detached house,Block 16,35,9,35,Street 10,394,395
+home_energy-0396,396,566.1824401659666,Row house,Block 16,36,9,36,Street 10,395,396
+home_energy-0397,397,525.8691098006791,Row house,Block 16,37,9,37,Street 10,396,397
+home_energy-0398,398,527.3777343167161,Row house,Block 16,38,9,38,Street 10,397,398
+home_energy-0399,399,561.9644929305874,Detached house,Block 16,39,9,39,Street 10,398,399
+home_energy-0400,400,247.6158242581997,Apartment,Block 16,40,9,40,Street 10,399,400
+home_energy-0401,401,272.8758618701427,Apartment,Block 17,1,10,1,Street 11,400,401
+home_energy-0402,402,133.2435210799358,Apartment,Block 17,2,10,2,Street 11,401,402
+home_energy-0403,403,672.3360069204571,Detached house,Block 17,3,10,3,Street 11,402,403
+home_energy-0404,404,478.0801764137282,Row house,Block 17,4,10,4,Street 11,403,404
+home_energy-0405,405,480.4709996618832,Row house,Block 17,5,10,5,Street 11,404,405
+home_energy-0406,406,302.1273903358226,Apartment,Block 17,6,10,6,Street 11,405,406
+home_energy-0407,407,523.4578417376531,Row house,Block 17,7,10,7,Street 11,406,407
+home_energy-0408,408,339.7214714613919,Apartment,Block 17,8,10,8,Street 11,407,408
+home_energy-0409,409,1239.416533877973,Detached house,Block 17,9,10,9,Street 11,408,409
+home_energy-0410,410,797.6209730487321,Detached house,Block 17,10,10,10,Street 11,409,410
+home_energy-0411,411,404.55607847021554,Apartment,Block 17,11,10,11,Street 11,410,411
+home_energy-0412,412,412.96209969954253,Row house,Block 17,12,10,12,Street 11,411,412
+home_energy-0413,413,345.9318009304173,Apartment,Block 17,13,10,13,Street 11,412,413
+home_energy-0414,414,342.4174865166296,Apartment,Block 17,14,10,14,Street 11,413,414
+home_energy-0415,415,461.1592158604368,Row house,Block 17,15,10,15,Street 11,414,415
+home_energy-0416,416,188.6786270475808,Apartment,Block 17,16,10,16,Street 11,415,416
+home_energy-0417,417,330.582953096681,Row house,Block 17,17,10,17,Street 11,416,417
+home_energy-0418,418,359.5021466327462,Apartment,Block 17,18,10,18,Street 11,417,418
+home_energy-0419,419,309.6739897606326,Apartment,Block 17,19,10,19,Street 11,418,419
+home_energy-0420,420,459.2748098318973,Row house,Block 17,20,10,20,Street 11,419,420
+home_energy-0421,421,256.9332922506822,Apartment,Block 17,21,10,21,Street 11,420,421
+home_energy-0422,422,323.30813341737905,Apartment,Block 17,22,10,22,Street 11,421,422
+home_energy-0423,423,907.2056233997599,Detached house,Block 17,23,10,23,Street 11,422,423
+home_energy-0424,424,862.8037016594881,Row house,Block 17,24,10,24,Street 11,423,424
+home_energy-0425,425,762.5217530782996,Detached house,Block 17,25,10,25,Street 11,424,425
+home_energy-0426,426,329.2902308584547,Apartment,Block 18,26,10,26,Street 11,425,426
+home_energy-0427,427,591.772291648854,Row house,Block 18,27,10,27,Street 11,426,427
+home_energy-0428,428,1194.965642104108,Detached house,Block 18,28,10,28,Street 11,427,428
+home_energy-0429,429,692.7036446488158,Apartment,Block 18,29,10,29,Street 11,428,429
+home_energy-0430,430,998.4442019582028,Detached house,Block 18,30,10,30,Street 11,429,430
+home_energy-0431,431,549.6500505553865,Detached house,Block 18,31,10,31,Street 11,430,431
+home_energy-0432,432,551.1818223990384,Row house,Block 18,32,10,32,Street 11,431,432
+home_energy-0433,433,602.2883764325577,Detached house,Block 18,33,10,33,Street 11,432,433
+home_energy-0434,434,261.1799395991266,Apartment,Block 18,34,10,34,Street 11,433,434
+home_energy-0435,435,941.0073610351396,Row house,Block 18,35,10,35,Street 11,434,435
+home_energy-0436,436,493.78444183273865,Row house,Block 18,36,10,36,Street 11,435,436
+home_energy-0437,437,281.67841274240465,Apartment,Block 18,37,10,37,Street 11,436,437
+home_energy-0438,438,826.5605944340122,Row house,Block 18,38,10,38,Street 11,437,438
+home_energy-0439,439,357.4646839044836,Apartment,Block 18,39,10,39,Street 11,438,439
+home_energy-0440,440,248.93410485038456,Apartment,Block 18,40,10,40,Street 11,439,440
+home_energy-0441,441,559.2333719730092,Row house,Block 18,1,11,1,Street 12,440,441
+home_energy-0442,442,559.3289456267643,Detached house,Block 18,2,11,2,Street 12,441,442
+home_energy-0443,443,656.9701285684309,Detached house,Block 18,3,11,3,Street 12,442,443
+home_energy-0444,444,581.6235992108672,Row house,Block 18,4,11,4,Street 12,443,444
+home_energy-0445,445,163.25808166921883,Apartment,Block 18,5,11,5,Street 12,444,445
+home_energy-0446,446,681.6654555653972,Row house,Block 18,6,11,6,Street 12,445,446
+home_energy-0447,447,918.0538354179175,Detached house,Block 18,7,11,7,Street 12,446,447
+home_energy-0448,448,708.3498410243566,Row house,Block 18,8,11,8,Street 12,447,448
+home_energy-0449,449,311.87281622714244,Apartment,Block 18,9,11,9,Street 12,448,449
+home_energy-0450,450,966.4336426964261,Detached house,Block 18,10,11,10,Street 12,449,450
+home_energy-0451,451,383.26007754944277,Row house,Block 19,11,11,11,Street 12,450,451
+home_energy-0452,452,604.0151395348478,Detached house,Block 19,12,11,12,Street 12,451,452
+home_energy-0453,453,338.25364757833484,Apartment,Block 19,13,11,13,Street 12,452,453
+home_energy-0454,454,519.7130361651997,Row house,Block 19,14,11,14,Street 12,453,454
+home_energy-0455,455,327.1873884608906,Apartment,Block 19,15,11,15,Street 12,454,455
+home_energy-0456,456,772.8253841916315,Row house,Block 19,16,11,16,Street 12,455,456
+home_energy-0457,457,734.3218960480868,Detached house,Block 19,17,11,17,Street 12,456,457
+home_energy-0458,458,590.1227071642888,Row house,Block 19,18,11,18,Street 12,457,458
+home_energy-0459,459,571.862483544606,Row house,Block 19,19,11,19,Street 12,458,459
+home_energy-0460,460,344.2332110476514,Apartment,Block 19,20,11,20,Street 12,459,460
+home_energy-0461,461,371.5007195819153,Apartment,Block 19,21,11,21,Street 12,460,461
+home_energy-0462,462,307.0695345255022,Row house,Block 19,22,11,22,Street 12,461,462
+home_energy-0463,463,278.12643098425684,Apartment,Block 19,23,11,23,Street 12,462,463
+home_energy-0464,464,718.0584198464037,Row house,Block 19,24,11,24,Street 12,463,464
+home_energy-0465,465,730.3913980855637,Detached house,Block 19,25,11,25,Street 12,464,465
+home_energy-0466,466,983.0153160492127,Detached house,Block 19,26,11,26,Street 12,465,466
+home_energy-0467,467,918.6281624669522,Detached house,Block 19,27,11,27,Street 12,466,467
+home_energy-0468,468,207.3133384644606,Row house,Block 19,28,11,28,Street 12,467,468
+home_energy-0469,469,221.76819271962714,Apartment,Block 19,29,11,29,Street 12,468,469
+home_energy-0470,470,269.0258066171026,Apartment,Block 19,30,11,30,Street 12,469,470
+home_energy-0471,471,267.77662841992975,Apartment,Block 19,31,11,31,Street 12,470,471
+home_energy-0472,472,287.04341566796893,Apartment,Block 19,32,11,32,Street 12,471,472
+home_energy-0473,473,700.6156063042752,Detached house,Block 19,33,11,33,Street 12,472,473
+home_energy-0474,474,404.167191900132,Row house,Block 19,34,11,34,Street 12,473,474
+home_energy-0475,475,268.8716827552204,Apartment,Block 19,35,11,35,Street 12,474,475
+home_energy-0476,476,253.6286476447718,Row house,Block 20,36,11,36,Street 12,475,476
+home_energy-0477,477,1258.477976628351,Detached house,Block 20,37,11,37,Street 12,476,477
+home_energy-0478,478,439.4361862652966,Apartment,Block 20,38,11,38,Street 12,477,478
+home_energy-0479,479,376.5483693185737,Apartment,Block 20,39,11,39,Street 12,478,479
+home_energy-0480,480,282.42216084399007,Apartment,Block 20,40,11,40,Street 12,479,480
+home_energy-0481,481,220.3516042552021,Apartment,Block 20,1,12,1,Street 13,480,481
+home_energy-0482,482,601.1016886178305,Apartment,Block 20,2,12,2,Street 13,481,482
+home_energy-0483,483,529.946383884199,Detached house,Block 20,3,12,3,Street 13,482,483
+home_energy-0484,484,1079.4602934324885,Detached house,Block 20,4,12,4,Street 13,483,484
+home_energy-0485,485,771.0639085708309,Detached house,Block 20,5,12,5,Street 13,484,485
+home_energy-0486,486,220.14993277364403,Apartment,Block 20,6,12,6,Street 13,485,486
+home_energy-0487,487,355.89819562855854,Row house,Block 20,7,12,7,Street 13,486,487
+home_energy-0488,488,255.012410621617,Apartment,Block 20,8,12,8,Street 13,487,488
+home_energy-0489,489,582.4687598066091,Detached house,Block 20,9,12,9,Street 13,488,489
+home_energy-0490,490,189.23916179488995,Apartment,Block 20,10,12,10,Street 13,489,490
+home_energy-0491,491,328.4640374944028,Apartment,Block 20,11,12,11,Street 13,490,491
+home_energy-0492,492,345.0260843900595,Row house,Block 20,12,12,12,Street 13,491,492
+home_energy-0493,493,571.2573838609773,Row house,Block 20,13,12,13,Street 13,492,493
+home_energy-0494,494,430.71205296620445,Row house,Block 20,14,12,14,Street 13,493,494
+home_energy-0495,495,732.8640534197689,Detached house,Block 20,15,12,15,Street 13,494,495
+home_energy-0496,496,299.36321780291763,Apartment,Block 20,16,12,16,Street 13,495,496
+home_energy-0497,497,257.38145073254424,Apartment,Block 20,17,12,17,Street 13,496,497
+home_energy-0498,498,681.8927948554434,Detached house,Block 20,18,12,18,Street 13,497,498
+home_energy-0499,499,739.5164886782502,Detached house,Block 20,19,12,19,Street 13,498,499
+home_energy-0500,500,1403.9201220885432,Detached house,Block 20,20,12,20,Street 13,499,500
+home_energy-0501,501,337.85626011888706,Row house,Block 21,21,12,21,Street 13,500,501
+home_energy-0502,502,621.8042669951453,Detached house,Block 21,22,12,22,Street 13,501,502
+home_energy-0503,503,442.14046851601705,Row house,Block 21,23,12,23,Street 13,502,503
+home_energy-0504,504,216.53898628273947,Apartment,Block 21,24,12,24,Street 13,503,504
+home_energy-0505,505,211.6160736725631,Apartment,Block 21,25,12,25,Street 13,504,505
+home_energy-0506,506,311.1433963816478,Row house,Block 21,26,12,26,Street 13,505,506
+home_energy-0507,507,309.18400456035226,Apartment,Block 21,27,12,27,Street 13,506,507
+home_energy-0508,508,267.7295916860595,Apartment,Block 21,28,12,28,Street 13,507,508
+home_energy-0509,509,330.46817029358016,Apartment,Block 21,29,12,29,Street 13,508,509
+home_energy-0510,510,321.5291611969787,Row house,Block 21,30,12,30,Street 13,509,510
+home_energy-0511,511,377.5223503545897,Row house,Block 21,31,12,31,Street 13,510,511
+home_energy-0512,512,1001.7622320224391,Detached house,Block 21,32,12,32,Street 13,511,512
+home_energy-0513,513,954.4163296173821,Detached house,Block 21,33,12,33,Street 13,512,513
+home_energy-0514,514,477.0479458298236,Detached house,Block 21,34,12,34,Street 13,513,514
+home_energy-0515,515,975.369801147097,Detached house,Block 21,35,12,35,Street 13,514,515
+home_energy-0516,516,417.6423294086862,Row house,Block 21,36,12,36,Street 13,515,516
+home_energy-0517,517,545.5349977213987,Detached house,Block 21,37,12,37,Street 13,516,517
+home_energy-0518,518,389.3731385087088,Apartment,Block 21,38,12,38,Street 13,517,518
+home_energy-0519,519,643.8946502935523,Row house,Block 21,39,12,39,Street 13,518,519
+home_energy-0520,520,359.7092939921189,Detached house,Block 21,40,12,40,Street 13,519,520
+home_energy-0521,521,636.2967123747283,Row house,Block 21,1,13,1,Street 14,520,521
+home_energy-0522,522,652.6026865035678,Detached house,Block 21,2,13,2,Street 14,521,522
+home_energy-0523,523,647.0539341301815,Detached house,Block 21,3,13,3,Street 14,522,523
+home_energy-0524,524,278.5081359402142,Apartment,Block 21,4,13,4,Street 14,523,524
+home_energy-0525,525,428.92723183632677,Apartment,Block 21,5,13,5,Street 14,524,525
+home_energy-0526,526,1232.5934459930734,Detached house,Block 22,6,13,6,Street 14,525,526
+home_energy-0527,527,603.7163277505119,Row house,Block 22,7,13,7,Street 14,526,527
+home_energy-0528,528,1064.1663269934609,Detached house,Block 22,8,13,8,Street 14,527,528
+home_energy-0529,529,1030.4468874381755,Row house,Block 22,9,13,9,Street 14,528,529
+home_energy-0530,530,343.9337881872675,Apartment,Block 22,10,13,10,Street 14,529,530
+home_energy-0531,531,255.18660876597593,Apartment,Block 22,11,13,11,Street 14,530,531
+home_energy-0532,532,635.647197527665,Row house,Block 22,12,13,12,Street 14,531,532
+home_energy-0533,533,426.8745599027242,Apartment,Block 22,13,13,13,Street 14,532,533
+home_energy-0534,534,518.3203534334439,Row house,Block 22,14,13,14,Street 14,533,534
+home_energy-0535,535,513.193827767183,Row house,Block 22,15,13,15,Street 14,534,535
+home_energy-0536,536,658.1294747193672,Apartment,Block 22,16,13,16,Street 14,535,536
+home_energy-0537,537,778.0882895450267,Detached house,Block 22,17,13,17,Street 14,536,537
+home_energy-0538,538,416.2990529813265,Row house,Block 22,18,13,18,Street 14,537,538
+home_energy-0539,539,243.5164139087714,Row house,Block 22,19,13,19,Street 14,538,539
+home_energy-0540,540,695.6693570376062,Row house,Block 22,20,13,20,Street 14,539,540
+home_energy-0541,541,1232.1622581310392,Detached house,Block 22,21,13,21,Street 14,540,541
+home_energy-0542,542,244.1323385677858,Apartment,Block 22,22,13,22,Street 14,541,542
+home_energy-0543,543,412.8330984373111,Apartment,Block 22,23,13,23,Street 14,542,543
+home_energy-0544,544,313.4192743581413,Apartment,Block 22,24,13,24,Street 14,543,544
+home_energy-0545,545,859.7099401606312,Detached house,Block 22,25,13,25,Street 14,544,545
+home_energy-0546,546,291.12355545631567,Apartment,Block 22,26,13,26,Street 14,545,546
+home_energy-0547,547,346.2437459344348,Apartment,Block 22,27,13,27,Street 14,546,547
+home_energy-0548,548,1093.792043104488,Detached house,Block 22,28,13,28,Street 14,547,548
+home_energy-0549,549,724.8868635059563,Detached house,Block 22,29,13,29,Street 14,548,549
+home_energy-0550,550,283.8766001728891,Apartment,Block 22,30,13,30,Street 14,549,550
+home_energy-0551,551,235.3109919951901,Apartment,Block 23,31,13,31,Street 14,550,551
+home_energy-0552,552,700.8460995858261,Row house,Block 23,32,13,32,Street 14,551,552
+home_energy-0553,553,389.8133947608164,Row house,Block 23,33,13,33,Street 14,552,553
+home_energy-0554,554,383.7176694660901,Apartment,Block 23,34,13,34,Street 14,553,554
+home_energy-0555,555,219.42606239526592,Apartment,Block 23,35,13,35,Street 14,554,555
+home_energy-0556,556,168.26802421383377,Apartment,Block 23,36,13,36,Street 14,555,556
+home_energy-0557,557,423.13432061072683,Row house,Block 23,37,13,37,Street 14,556,557
+home_energy-0558,558,341.7364200648385,Apartment,Block 23,38,13,38,Street 14,557,558
+home_energy-0559,559,1070.313528660375,Detached house,Block 23,39,13,39,Street 14,558,559
+home_energy-0560,560,404.3258401391756,Apartment,Block 23,40,13,40,Street 14,559,560
+home_energy-0561,561,551.3117195939742,Row house,Block 23,1,14,1,Street 15,560,561
+home_energy-0562,562,237.50423381204666,Row house,Block 23,2,14,2,Street 15,561,562
+home_energy-0563,563,368.0618460934315,Apartment,Block 23,3,14,3,Street 15,562,563
+home_energy-0564,564,497.313140823981,Detached house,Block 23,4,14,4,Street 15,563,564
+home_energy-0565,565,628.2124582223863,Detached house,Block 23,5,14,5,Street 15,564,565
+home_energy-0566,566,544.2522143719575,Apartment,Block 23,6,14,6,Street 15,565,566
+home_energy-0567,567,430.3887133419843,Apartment,Block 23,7,14,7,Street 15,566,567
+home_energy-0568,568,362.95821052005147,Row house,Block 23,8,14,8,Street 15,567,568
+home_energy-0569,569,287.6840575009882,Apartment,Block 23,9,14,9,Street 15,568,569
+home_energy-0570,570,981.0641788975811,Detached house,Block 23,10,14,10,Street 15,569,570
+home_energy-0571,571,305.55729813596184,Apartment,Block 23,11,14,11,Street 15,570,571
+home_energy-0572,572,470.5024592087029,Row house,Block 23,12,14,12,Street 15,571,572
+home_energy-0573,573,358.8115883289755,Row house,Block 23,13,14,13,Street 15,572,573
+home_energy-0574,574,375.24511375858077,Apartment,Block 23,14,14,14,Street 15,573,574
+home_energy-0575,575,613.7005795625663,Row house,Block 23,15,14,15,Street 15,574,575
+home_energy-0576,576,616.6762196113874,Detached house,Block 24,16,14,16,Street 15,575,576
+home_energy-0577,577,276.1930766751348,Row house,Block 24,17,14,17,Street 15,576,577
+home_energy-0578,578,1344.993438291536,Detached house,Block 24,18,14,18,Street 15,577,578
+home_energy-0579,579,261.5472852919633,Apartment,Block 24,19,14,19,Street 15,578,579
+home_energy-0580,580,887.8734002175615,Detached house,Block 24,20,14,20,Street 15,579,580
+home_energy-0581,581,607.0238683124926,Detached house,Block 24,21,14,21,Street 15,580,581
+home_energy-0582,582,406.0049123133441,Row house,Block 24,22,14,22,Street 15,581,582
+home_energy-0583,583,675.6653367959652,Row house,Block 24,23,14,23,Street 15,582,583
+home_energy-0584,584,461.68087296692164,Row house,Block 24,24,14,24,Street 15,583,584
+home_energy-0585,585,988.3280573870552,Detached house,Block 24,25,14,25,Street 15,584,585
+home_energy-0586,586,644.1207554318122,Row house,Block 24,26,14,26,Street 15,585,586
+home_energy-0587,587,673.1639670238801,Detached house,Block 24,27,14,27,Street 15,586,587
+home_energy-0588,588,554.7163123175887,Row house,Block 24,28,14,28,Street 15,587,588
+home_energy-0589,589,407.62229724742076,Apartment,Block 24,29,14,29,Street 15,588,589
+home_energy-0590,590,737.0196369636393,Row house,Block 24,30,14,30,Street 15,589,590
+home_energy-0591,591,298.6923845270438,Apartment,Block 24,31,14,31,Street 15,590,591
+home_energy-0592,592,788.3080555159421,Detached house,Block 24,32,14,32,Street 15,591,592
+home_energy-0593,593,593.6568540097996,Detached house,Block 24,33,14,33,Street 15,592,593
+home_energy-0594,594,409.1825611839061,Apartment,Block 24,34,14,34,Street 15,593,594
+home_energy-0595,595,810.8203384335012,Detached house,Block 24,35,14,35,Street 15,594,595
+home_energy-0596,596,528.1563699321061,Detached house,Block 24,36,14,36,Street 15,595,596
+home_energy-0597,597,708.9786301461571,Detached house,Block 24,37,14,37,Street 15,596,597
+home_energy-0598,598,313.2597484113214,Apartment,Block 24,38,14,38,Street 15,597,598
+home_energy-0599,599,427.28479368532135,Row house,Block 24,39,14,39,Street 15,598,599
+home_energy-0600,600,261.548201274733,Apartment,Block 24,40,14,40,Street 15,599,600
+home_energy-0601,601,523.080784967261,Detached house,Block 25,1,15,1,Street 16,600,601
+home_energy-0602,602,568.3272547706713,Row house,Block 25,2,15,2,Street 16,601,602
+home_energy-0603,603,751.5022429175914,Detached house,Block 25,3,15,3,Street 16,602,603
+home_energy-0604,604,726.2165820685387,Row house,Block 25,4,15,4,Street 16,603,604
+home_energy-0605,605,827.4341275783447,Detached house,Block 25,5,15,5,Street 16,604,605
+home_energy-0606,606,709.6601976128433,Row house,Block 25,6,15,6,Street 16,605,606
+home_energy-0607,607,597.6101753347783,Detached house,Block 25,7,15,7,Street 16,606,607
+home_energy-0608,608,955.9716626662613,Detached house,Block 25,8,15,8,Street 16,607,608
+home_energy-0609,609,1061.4769101210838,Detached house,Block 25,9,15,9,Street 16,608,609
+home_energy-0610,610,690.188564730656,Row house,Block 25,10,15,10,Street 16,609,610
+home_energy-0611,611,324.09193270784994,Apartment,Block 25,11,15,11,Street 16,610,611
+home_energy-0612,612,424.5319027536542,Row house,Block 25,12,15,12,Street 16,611,612
+home_energy-0613,613,1408.3942219070332,Detached house,Block 25,13,15,13,Street 16,612,613
+home_energy-0614,614,332.5270848682815,Apartment,Block 25,14,15,14,Street 16,613,614
+home_energy-0615,615,387.9134224072978,Row house,Block 25,15,15,15,Street 16,614,615
+home_energy-0616,616,331.21287532403676,Apartment,Block 25,16,15,16,Street 16,615,616
+home_energy-0617,617,611.8892871884059,Row house,Block 25,17,15,17,Street 16,616,617
+home_energy-0618,618,285.41657684817477,Apartment,Block 25,18,15,18,Street 16,617,618
+home_energy-0619,619,399.44875034346165,Apartment,Block 25,19,15,19,Street 16,618,619
+home_energy-0620,620,462.09169245911545,Apartment,Block 25,20,15,20,Street 16,619,620
+home_energy-0621,621,548.4794507343587,Row house,Block 25,21,15,21,Street 16,620,621
+home_energy-0622,622,1162.1744575227992,Detached house,Block 25,22,15,22,Street 16,621,622
+home_energy-0623,623,537.0359601004994,Row house,Block 25,23,15,23,Street 16,622,623
+home_energy-0624,624,747.1787640300918,Detached house,Block 25,24,15,24,Street 16,623,624
+home_energy-0625,625,893.0983788698738,Row house,Block 25,25,15,25,Street 16,624,625
+home_energy-0626,626,756.2036878944973,Row house,Block 26,26,15,26,Street 16,625,626
+home_energy-0627,627,647.4538502733759,Row house,Block 26,27,15,27,Street 16,626,627
+home_energy-0628,628,565.9889518054208,Detached house,Block 26,28,15,28,Street 16,627,628
+home_energy-0629,629,414.98611103183646,Row house,Block 26,29,15,29,Street 16,628,629
+home_energy-0630,630,588.6046070883751,Detached house,Block 26,30,15,30,Street 16,629,630
+home_energy-0631,631,393.74287346010505,Apartment,Block 26,31,15,31,Street 16,630,631
+home_energy-0632,632,959.76546849876,Detached house,Block 26,32,15,32,Street 16,631,632
+home_energy-0633,633,1095.70279343088,Detached house,Block 26,33,15,33,Street 16,632,633
+home_energy-0634,634,543.0563219375288,Apartment,Block 26,34,15,34,Street 16,633,634
+home_energy-0635,635,397.15293545888534,Row house,Block 26,35,15,35,Street 16,634,635
+home_energy-0636,636,266.6878004601418,Apartment,Block 26,36,15,36,Street 16,635,636
+home_energy-0637,637,476.4836832088209,Row house,Block 26,37,15,37,Street 16,636,637
+home_energy-0638,638,717.9526520681148,Row house,Block 26,38,15,38,Street 16,637,638
+home_energy-0639,639,434.5854684094973,Apartment,Block 26,39,15,39,Street 16,638,639
+home_energy-0640,640,709.7042976207191,Detached house,Block 26,40,15,40,Street 16,639,640
+home_energy-0641,641,507.7488822028632,Row house,Block 26,1,16,1,Street 17,640,641
+home_energy-0642,642,446.46204431737334,Apartment,Block 26,2,16,2,Street 17,641,642
+home_energy-0643,643,639.1689135735942,Row house,Block 26,3,16,3,Street 17,642,643
+home_energy-0644,644,539.8160492737284,Apartment,Block 26,4,16,4,Street 17,643,644
+home_energy-0645,645,312.5960715535516,Apartment,Block 26,5,16,5,Street 17,644,645
+home_energy-0646,646,928.7094240993775,Detached house,Block 26,6,16,6,Street 17,645,646
+home_energy-0647,647,296.30905441171126,Apartment,Block 26,7,16,7,Street 17,646,647
+home_energy-0648,648,561.79063537589,Apartment,Block 26,8,16,8,Street 17,647,648
+home_energy-0649,649,1314.4900725796406,Detached house,Block 26,9,16,9,Street 17,648,649
+home_energy-0650,650,1119.306176883861,Detached house,Block 26,10,16,10,Street 17,649,650
+home_energy-0651,651,413.7586295234762,Apartment,Block 27,11,16,11,Street 17,650,651
+home_energy-0652,652,733.8061387170115,Row house,Block 27,12,16,12,Street 17,651,652
+home_energy-0653,653,751.3111469961515,Row house,Block 27,13,16,13,Street 17,652,653
+home_energy-0654,654,1249.1949082455028,Detached house,Block 27,14,16,14,Street 17,653,654
+home_energy-0655,655,607.9701697127778,Detached house,Block 27,15,16,15,Street 17,654,655
+home_energy-0656,656,384.2430478705819,Row house,Block 27,16,16,16,Street 17,655,656
+home_energy-0657,657,455.82329823164525,Apartment,Block 27,17,16,17,Street 17,656,657
+home_energy-0658,658,273.6997884634711,Apartment,Block 27,18,16,18,Street 17,657,658
+home_energy-0659,659,183.37629446867493,Apartment,Block 27,19,16,19,Street 17,658,659
+home_energy-0660,660,271.41087069999094,Apartment,Block 27,20,16,20,Street 17,659,660
+home_energy-0661,661,662.8931273701821,Row house,Block 27,21,16,21,Street 17,660,661
+home_energy-0662,662,270.6710803783707,Apartment,Block 27,22,16,22,Street 17,661,662
+home_energy-0663,663,614.2385138474008,Row house,Block 27,23,16,23,Street 17,662,663
+home_energy-0664,664,340.8897008620361,Apartment,Block 27,24,16,24,Street 17,663,664
+home_energy-0665,665,208.20400523118005,Apartment,Block 27,25,16,25,Street 17,664,665
+home_energy-0666,666,356.25138381247854,Apartment,Block 27,26,16,26,Street 17,665,666
+home_energy-0667,667,490.67815927597616,Row house,Block 27,27,16,27,Street 17,666,667
+home_energy-0668,668,641.6444425440834,Detached house,Block 27,28,16,28,Street 17,667,668
+home_energy-0669,669,318.9176225069049,Row house,Block 27,29,16,29,Street 17,668,669
+home_energy-0670,670,1220.453262103032,Detached house,Block 27,30,16,30,Street 17,669,670
+home_energy-0671,671,575.5419377926365,Detached house,Block 27,31,16,31,Street 17,670,671
+home_energy-0672,672,169.16881409194104,Apartment,Block 27,32,16,32,Street 17,671,672
+home_energy-0673,673,970.3912218005123,Detached house,Block 27,33,16,33,Street 17,672,673
+home_energy-0674,674,661.5090956547223,Detached house,Block 27,34,16,34,Street 17,673,674
+home_energy-0675,675,443.89364786019854,Apartment,Block 27,35,16,35,Street 17,674,675
+home_energy-0676,676,370.7706375818045,Apartment,Block 28,36,16,36,Street 17,675,676
+home_energy-0677,677,924.9574485534732,Detached house,Block 28,37,16,37,Street 17,676,677
+home_energy-0678,678,456.00241592296845,Apartment,Block 28,38,16,38,Street 17,677,678
+home_energy-0679,679,962.114073893082,Detached house,Block 28,39,16,39,Street 17,678,679
+home_energy-0680,680,621.7731452009956,Row house,Block 28,40,16,40,Street 17,679,680
+home_energy-0681,681,831.2802428961215,Row house,Block 28,1,17,1,Street 18,680,681
+home_energy-0682,682,291.8970352981615,Apartment,Block 28,2,17,2,Street 18,681,682
+home_energy-0683,683,710.1546275468517,Row house,Block 28,3,17,3,Street 18,682,683
+home_energy-0684,684,655.3331699081521,Row house,Block 28,4,17,4,Street 18,683,684
+home_energy-0685,685,236.6809492363725,Apartment,Block 28,5,17,5,Street 18,684,685
+home_energy-0686,686,533.4264274044835,Apartment,Block 28,6,17,6,Street 18,685,686
+home_energy-0687,687,481.8174084065084,Apartment,Block 28,7,17,7,Street 18,686,687
+home_energy-0688,688,606.6482176705534,Apartment,Block 28,8,17,8,Street 18,687,688
+home_energy-0689,689,815.8995876372867,Detached house,Block 28,9,17,9,Street 18,688,689
+home_energy-0690,690,432.883664206713,Row house,Block 28,10,17,10,Street 18,689,690
+home_energy-0691,691,960.2959865034532,Apartment,Block 28,11,17,11,Street 18,690,691
+home_energy-0692,692,282.2825866711804,Apartment,Block 28,12,17,12,Street 18,691,692
+home_energy-0693,693,474.40544842837886,Row house,Block 28,13,17,13,Street 18,692,693
+home_energy-0694,694,452.04455549171496,Apartment,Block 28,14,17,14,Street 18,693,694
+home_energy-0695,695,528.4564420784902,Row house,Block 28,15,17,15,Street 18,694,695
+home_energy-0696,696,680.7240453162549,Row house,Block 28,16,17,16,Street 18,695,696
+home_energy-0697,697,624.9926950456817,Detached house,Block 28,17,17,17,Street 18,696,697
+home_energy-0698,698,558.9167576370053,Detached house,Block 28,18,17,18,Street 18,697,698
+home_energy-0699,699,510.58373281307513,Row house,Block 28,19,17,19,Street 18,698,699
+home_energy-0700,700,736.2958492382727,Row house,Block 28,20,17,20,Street 18,699,700
+home_energy-0701,701,292.96106848368396,Apartment,Block 29,21,17,21,Street 18,700,701
+home_energy-0702,702,1028.1065412396745,Detached house,Block 29,22,17,22,Street 18,701,702
+home_energy-0703,703,429.73817727467656,Row house,Block 29,23,17,23,Street 18,702,703
+home_energy-0704,704,760.2459082405774,Detached house,Block 29,24,17,24,Street 18,703,704
+home_energy-0705,705,547.3853443958778,Detached house,Block 29,25,17,25,Street 18,704,705
+home_energy-0706,706,463.7806381553636,Detached house,Block 29,26,17,26,Street 18,705,706
+home_energy-0707,707,323.19985918123933,Row house,Block 29,27,17,27,Street 18,706,707
+home_energy-0708,708,233.16251197383156,Apartment,Block 29,28,17,28,Street 18,707,708
+home_energy-0709,709,837.5123241122043,Row house,Block 29,29,17,29,Street 18,708,709
+home_energy-0710,710,316.22962754823135,Row house,Block 29,30,17,30,Street 18,709,710
+home_energy-0711,711,356.9782190032001,Row house,Block 29,31,17,31,Street 18,710,711
+home_energy-0712,712,700.927209265074,Row house,Block 29,32,17,32,Street 18,711,712
+home_energy-0713,713,380.8219260236618,Row house,Block 29,33,17,33,Street 18,712,713
+home_energy-0714,714,352.9231114747844,Apartment,Block 29,34,17,34,Street 18,713,714
+home_energy-0715,715,149.46472251718066,Apartment,Block 29,35,17,35,Street 18,714,715
+home_energy-0716,716,221.10715443374286,Apartment,Block 29,36,17,36,Street 18,715,716
+home_energy-0717,717,344.833683679946,Apartment,Block 29,37,17,37,Street 18,716,717
+home_energy-0718,718,279.3711016538531,Row house,Block 29,38,17,38,Street 18,717,718
+home_energy-0719,719,312.0672087143247,Apartment,Block 29,39,17,39,Street 18,718,719
+home_energy-0720,720,298.81711408992913,Apartment,Block 29,40,17,40,Street 18,719,720
+home_energy-0721,721,392.5989387830328,Row house,Block 29,1,18,1,Street 19,720,721
+home_energy-0722,722,661.3570025467608,Detached house,Block 29,2,18,2,Street 19,721,722
+home_energy-0723,723,365.20997732366203,Apartment,Block 29,3,18,3,Street 19,722,723
+home_energy-0724,724,457.3296036253474,Row house,Block 29,4,18,4,Street 19,723,724
+home_energy-0725,725,396.959780675722,Apartment,Block 29,5,18,5,Street 19,724,725
+home_energy-0726,726,429.834355558609,Apartment,Block 30,6,18,6,Street 19,725,726
+home_energy-0727,727,847.6652154850096,Row house,Block 30,7,18,7,Street 19,726,727
+home_energy-0728,728,727.5226457189335,Detached house,Block 30,8,18,8,Street 19,727,728
+home_energy-0729,729,868.9361450207336,Detached house,Block 30,9,18,9,Street 19,728,729
+home_energy-0730,730,389.5548271056945,Row house,Block 30,10,18,10,Street 19,729,730
+home_energy-0731,731,409.39849120676223,Apartment,Block 30,11,18,11,Street 19,730,731
+home_energy-0732,732,274.75143894682304,Apartment,Block 30,12,18,12,Street 19,731,732
+home_energy-0733,733,993.3584517024674,Detached house,Block 30,13,18,13,Street 19,732,733
+home_energy-0734,734,759.6205466244029,Detached house,Block 30,14,18,14,Street 19,733,734
+home_energy-0735,735,507.6085499552671,Row house,Block 30,15,18,15,Street 19,734,735
+home_energy-0736,736,572.3205037592014,Row house,Block 30,16,18,16,Street 19,735,736
+home_energy-0737,737,427.7288002245909,Row house,Block 30,17,18,17,Street 19,736,737
+home_energy-0738,738,675.6383933224749,Detached house,Block 30,18,18,18,Street 19,737,738
+home_energy-0739,739,282.031959435654,Apartment,Block 30,19,18,19,Street 19,738,739
+home_energy-0740,740,288.9548892680636,Apartment,Block 30,20,18,20,Street 19,739,740
+home_energy-0741,741,643.215841056711,Row house,Block 30,21,18,21,Street 19,740,741
+home_energy-0742,742,302.3059255486788,Apartment,Block 30,22,18,22,Street 19,741,742
+home_energy-0743,743,285.8721671549126,Apartment,Block 30,23,18,23,Street 19,742,743
+home_energy-0744,744,1054.2083355602056,Detached house,Block 30,24,18,24,Street 19,743,744
+home_energy-0745,745,655.86533712283,Row house,Block 30,25,18,25,Street 19,744,745
+home_energy-0746,746,508.5618585500694,Row house,Block 30,26,18,26,Street 19,745,746
+home_energy-0747,747,709.4214491749689,Apartment,Block 30,27,18,27,Street 19,746,747
+home_energy-0748,748,389.43354582374997,Row house,Block 30,28,18,28,Street 19,747,748
+home_energy-0749,749,862.4868772923189,Row house,Block 30,29,18,29,Street 19,748,749
+home_energy-0750,750,575.6997162342425,Row house,Block 30,30,18,30,Street 19,749,750
+home_energy-0751,751,629.3072740746272,Row house,Block 31,31,18,31,Street 19,750,751
+home_energy-0752,752,657.5577296288228,Detached house,Block 31,32,18,32,Street 19,751,752
+home_energy-0753,753,1020.9287607276376,Detached house,Block 31,33,18,33,Street 19,752,753
+home_energy-0754,754,220.48644185956016,Apartment,Block 31,34,18,34,Street 19,753,754
+home_energy-0755,755,376.2569075516187,Apartment,Block 31,35,18,35,Street 19,754,755
+home_energy-0756,756,320.2201382658011,Apartment,Block 31,36,18,36,Street 19,755,756
+home_energy-0757,757,609.9160904398216,Row house,Block 31,37,18,37,Street 19,756,757
+home_energy-0758,758,622.3819313940231,Detached house,Block 31,38,18,38,Street 19,757,758
+home_energy-0759,759,336.28279433949876,Apartment,Block 31,39,18,39,Street 19,758,759
+home_energy-0760,760,569.0421877074955,Detached house,Block 31,40,18,40,Street 19,759,760
+home_energy-0761,761,266.14329890041904,Apartment,Block 31,1,19,1,Street 20,760,761
+home_energy-0762,762,432.3448510355818,Row house,Block 31,2,19,2,Street 20,761,762
+home_energy-0763,763,388.386705109367,Row house,Block 31,3,19,3,Street 20,762,763
+home_energy-0764,764,402.0179233495049,Row house,Block 31,4,19,4,Street 20,763,764
+home_energy-0765,765,498.9054460451074,Detached house,Block 31,5,19,5,Street 20,764,765
+home_energy-0766,766,448.58624777209127,Row house,Block 31,6,19,6,Street 20,765,766
+home_energy-0767,767,719.0925136452346,Row house,Block 31,7,19,7,Street 20,766,767
+home_energy-0768,768,1090.625949619977,Row house,Block 31,8,19,8,Street 20,767,768
+home_energy-0769,769,230.67071281092834,Apartment,Block 31,9,19,9,Street 20,768,769
+home_energy-0770,770,371.27850122866124,Row house,Block 31,10,19,10,Street 20,769,770
+home_energy-0771,771,796.122240141912,Detached house,Block 31,11,19,11,Street 20,770,771
+home_energy-0772,772,836.6235898047221,Detached house,Block 31,12,19,12,Street 20,771,772
+home_energy-0773,773,316.4880702014301,Row house,Block 31,13,19,13,Street 20,772,773
+home_energy-0774,774,233.70710533803165,Row house,Block 31,14,19,14,Street 20,773,774
+home_energy-0775,775,503.86298427566027,Row house,Block 31,15,19,15,Street 20,774,775
+home_energy-0776,776,895.1636696169262,Row house,Block 32,16,19,16,Street 20,775,776
+home_energy-0777,777,584.481411587269,Apartment,Block 32,17,19,17,Street 20,776,777
+home_energy-0778,778,380.918034930537,Apartment,Block 32,18,19,18,Street 20,777,778
+home_energy-0779,779,1406.9709886941964,Detached house,Block 32,19,19,19,Street 20,778,779
+home_energy-0780,780,881.6476579337724,Detached house,Block 32,20,19,20,Street 20,779,780
+home_energy-0781,781,251.31700435120655,Apartment,Block 32,21,19,21,Street 20,780,781
+home_energy-0782,782,576.6289798507506,Row house,Block 32,22,19,22,Street 20,781,782
+home_energy-0783,783,818.4495837806405,Row house,Block 32,23,19,23,Street 20,782,783
+home_energy-0784,784,624.1184827587391,Row house,Block 32,24,19,24,Street 20,783,784
+home_energy-0785,785,506.5789861795732,Row house,Block 32,25,19,25,Street 20,784,785
+home_energy-0786,786,388.2361497846738,Apartment,Block 32,26,19,26,Street 20,785,786
+home_energy-0787,787,663.9836554055553,Row house,Block 32,27,19,27,Street 20,786,787
+home_energy-0788,788,625.8191699817844,Row house,Block 32,28,19,28,Street 20,787,788
+home_energy-0789,789,418.4060385423259,Apartment,Block 32,29,19,29,Street 20,788,789
+home_energy-0790,790,427.88482273604393,Apartment,Block 32,30,19,30,Street 20,789,790
+home_energy-0791,791,827.0610329501495,Row house,Block 32,31,19,31,Street 20,790,791
+home_energy-0792,792,965.6192826276604,Detached house,Block 32,32,19,32,Street 20,791,792
+home_energy-0793,793,365.13890840009657,Apartment,Block 32,33,19,33,Street 20,792,793
+home_energy-0794,794,668.7175894292416,Row house,Block 32,34,19,34,Street 20,793,794
+home_energy-0795,795,717.0247983138545,Row house,Block 32,35,19,35,Street 20,794,795
+home_energy-0796,796,356.31040709132685,Row house,Block 32,36,19,36,Street 20,795,796
+home_energy-0797,797,1309.081128490555,Detached house,Block 32,37,19,37,Street 20,796,797
+home_energy-0798,798,998.9106331583091,Row house,Block 32,38,19,38,Street 20,797,798
+home_energy-0799,799,935.5768007940607,Detached house,Block 32,39,19,39,Street 20,798,799
+home_energy-0800,800,722.2115722557778,Row house,Block 32,40,19,40,Street 20,799,800
+home_energy-0801,801,706.5528276985356,Detached house,Block 33,1,20,1,Street 21,800,801
+home_energy-0802,802,1078.831473207923,Detached house,Block 33,2,20,2,Street 21,801,802
+home_energy-0803,803,281.3700834895938,Apartment,Block 33,3,20,3,Street 21,802,803
+home_energy-0804,804,930.8741000795561,Detached house,Block 33,4,20,4,Street 21,803,804
+home_energy-0805,805,1047.9792598753581,Detached house,Block 33,5,20,5,Street 21,804,805
+home_energy-0806,806,450.7576469401816,Row house,Block 33,6,20,6,Street 21,805,806
+home_energy-0807,807,632.7154184668876,Detached house,Block 33,7,20,7,Street 21,806,807
+home_energy-0808,808,795.2114079725809,Detached house,Block 33,8,20,8,Street 21,807,808
+home_energy-0809,809,481.8674107695628,Row house,Block 33,9,20,9,Street 21,808,809
+home_energy-0810,810,517.9258343415484,Row house,Block 33,10,20,10,Street 21,809,810
+home_energy-0811,811,261.15280619962857,Apartment,Block 33,11,20,11,Street 21,810,811
+home_energy-0812,812,789.5860276561758,Row house,Block 33,12,20,12,Street 21,811,812
+home_energy-0813,813,526.1210152413965,Row house,Block 33,13,20,13,Street 21,812,813
+home_energy-0814,814,651.2654410779774,Row house,Block 33,14,20,14,Street 21,813,814
+home_energy-0815,815,350.31677088638213,Row house,Block 33,15,20,15,Street 21,814,815
+home_energy-0816,816,304.42155211077045,Apartment,Block 33,16,20,16,Street 21,815,816
+home_energy-0817,817,585.7898032768512,Apartment,Block 33,17,20,17,Street 21,816,817
+home_energy-0818,818,677.7088158120313,Detached house,Block 33,18,20,18,Street 21,817,818
+home_energy-0819,819,960.146124793623,Detached house,Block 33,19,20,19,Street 21,818,819
+home_energy-0820,820,1067.5388098957078,Row house,Block 33,20,20,20,Street 21,819,820
+home_energy-0821,821,362.7729464620344,Apartment,Block 33,21,20,21,Street 21,820,821
+home_energy-0822,822,570.0338537291532,Apartment,Block 33,22,20,22,Street 21,821,822
+home_energy-0823,823,277.42655276294016,Apartment,Block 33,23,20,23,Street 21,822,823
+home_energy-0824,824,763.6409687343669,Detached house,Block 33,24,20,24,Street 21,823,824
+home_energy-0825,825,356.4418168411349,Apartment,Block 33,25,20,25,Street 21,824,825
+home_energy-0826,826,772.5045099701525,Detached house,Block 34,26,20,26,Street 21,825,826
+home_energy-0827,827,651.4305670679188,Row house,Block 34,27,20,27,Street 21,826,827
+home_energy-0828,828,345.0786991468039,Row house,Block 34,28,20,28,Street 21,827,828
+home_energy-0829,829,427.58460621316874,Row house,Block 34,29,20,29,Street 21,828,829
+home_energy-0830,830,1344.7946782164192,Detached house,Block 34,30,20,30,Street 21,829,830
+home_energy-0831,831,609.1153350151997,Row house,Block 34,31,20,31,Street 21,830,831
+home_energy-0832,832,432.7509010607057,Apartment,Block 34,32,20,32,Street 21,831,832
+home_energy-0833,833,619.1691732654955,Apartment,Block 34,33,20,33,Street 21,832,833
+home_energy-0834,834,348.01645450842096,Row house,Block 34,34,20,34,Street 21,833,834
+home_energy-0835,835,370.79689246676367,Detached house,Block 34,35,20,35,Street 21,834,835
+home_energy-0836,836,998.9303504045287,Row house,Block 34,36,20,36,Street 21,835,836
+home_energy-0837,837,247.71055925917844,Apartment,Block 34,37,20,37,Street 21,836,837
+home_energy-0838,838,382.5536565675843,Apartment,Block 34,38,20,38,Street 21,837,838
+home_energy-0839,839,556.546487543657,Detached house,Block 34,39,20,39,Street 21,838,839
+home_energy-0840,840,420.933095786199,Detached house,Block 34,40,20,40,Street 21,839,840
+home_energy-0841,841,884.7951259253822,Detached house,Block 34,1,21,1,Street 22,840,841
+home_energy-0842,842,1040.8050357794543,Detached house,Block 34,2,21,2,Street 22,841,842
+home_energy-0843,843,457.169049179246,Row house,Block 34,3,21,3,Street 22,842,843
+home_energy-0844,844,422.25348778561107,Detached house,Block 34,4,21,4,Street 22,843,844
+home_energy-0845,845,991.314702836561,Detached house,Block 34,5,21,5,Street 22,844,845
+home_energy-0846,846,657.8857732319207,Apartment,Block 34,6,21,6,Street 22,845,846
+home_energy-0847,847,537.838900574798,Detached house,Block 34,7,21,7,Street 22,846,847
+home_energy-0848,848,735.1970890349955,Row house,Block 34,8,21,8,Street 22,847,848
+home_energy-0849,849,404.1957741283139,Apartment,Block 34,9,21,9,Street 22,848,849
+home_energy-0850,850,213.50755576864424,Apartment,Block 34,10,21,10,Street 22,849,850
+home_energy-0851,851,411.3332877152091,Apartment,Block 35,11,21,11,Street 22,850,851
+home_energy-0852,852,504.6157485477484,Row house,Block 35,12,21,12,Street 22,851,852
+home_energy-0853,853,707.3748073123703,Detached house,Block 35,13,21,13,Street 22,852,853
+home_energy-0854,854,1082.6143900394309,Detached house,Block 35,14,21,14,Street 22,853,854
+home_energy-0855,855,482.3312257455173,Row house,Block 35,15,21,15,Street 22,854,855
+home_energy-0856,856,1083.7106070931043,Detached house,Block 35,16,21,16,Street 22,855,856
+home_energy-0857,857,1620.6009858005943,Detached house,Block 35,17,21,17,Street 22,856,857
+home_energy-0858,858,788.3619996611638,Detached house,Block 35,18,21,18,Street 22,857,858
+home_energy-0859,859,843.9497140597792,Detached house,Block 35,19,21,19,Street 22,858,859
+home_energy-0860,860,403.40317578961265,Row house,Block 35,20,21,20,Street 22,859,860
+home_energy-0861,861,483.3609785864077,Apartment,Block 35,21,21,21,Street 22,860,861
+home_energy-0862,862,331.7889440077182,Row house,Block 35,22,21,22,Street 22,861,862
+home_energy-0863,863,636.167702318853,Detached house,Block 35,23,21,23,Street 22,862,863
+home_energy-0864,864,300.4938968497392,Apartment,Block 35,24,21,24,Street 22,863,864
+home_energy-0865,865,455.56654397977337,Row house,Block 35,25,21,25,Street 22,864,865
+home_energy-0866,866,388.52169517801207,Row house,Block 35,26,21,26,Street 22,865,866
+home_energy-0867,867,398.43189749764906,Apartment,Block 35,27,21,27,Street 22,866,867
+home_energy-0868,868,438.4178696628333,Row house,Block 35,28,21,28,Street 22,867,868
+home_energy-0869,869,389.94306311692907,Detached house,Block 35,29,21,29,Street 22,868,869
+home_energy-0870,870,433.7437831070424,Apartment,Block 35,30,21,30,Street 22,869,870
+home_energy-0871,871,1249.9560200365595,Detached house,Block 35,31,21,31,Street 22,870,871
+home_energy-0872,872,259.01908574256436,Apartment,Block 35,32,21,32,Street 22,871,872
+home_energy-0873,873,723.2162539847488,Row house,Block 35,33,21,33,Street 22,872,873
+home_energy-0874,874,633.7359787348502,Detached house,Block 35,34,21,34,Street 22,873,874
+home_energy-0875,875,227.28558314116444,Apartment,Block 35,35,21,35,Street 22,874,875
+home_energy-0876,876,659.9143235778927,Detached house,Block 36,36,21,36,Street 22,875,876
+home_energy-0877,877,920.1586140565767,Row house,Block 36,37,21,37,Street 22,876,877
+home_energy-0878,878,1311.553631573903,Detached house,Block 36,38,21,38,Street 22,877,878
+home_energy-0879,879,693.634638160926,Row house,Block 36,39,21,39,Street 22,878,879
+home_energy-0880,880,642.378551493275,Detached house,Block 36,40,21,40,Street 22,879,880
+home_energy-0881,881,455.43826127363883,Apartment,Block 36,1,22,1,Street 23,880,881
+home_energy-0882,882,406.48580079352797,Row house,Block 36,2,22,2,Street 23,881,882
+home_energy-0883,883,679.2468729409057,Row house,Block 36,3,22,3,Street 23,882,883
+home_energy-0884,884,478.0446608500931,Row house,Block 36,4,22,4,Street 23,883,884
+home_energy-0885,885,733.5001379657182,Detached house,Block 36,5,22,5,Street 23,884,885
+home_energy-0886,886,306.2901226361165,Apartment,Block 36,6,22,6,Street 23,885,886
+home_energy-0887,887,467.205303034001,Detached house,Block 36,7,22,7,Street 23,886,887
+home_energy-0888,888,332.5158129980375,Row house,Block 36,8,22,8,Street 23,887,888
+home_energy-0889,889,831.8603500690547,Detached house,Block 36,9,22,9,Street 23,888,889
+home_energy-0890,890,259.5630319543708,Apartment,Block 36,10,22,10,Street 23,889,890
+home_energy-0891,891,1113.5809660828675,Detached house,Block 36,11,22,11,Street 23,890,891
+home_energy-0892,892,1237.822188010863,Detached house,Block 36,12,22,12,Street 23,891,892
+home_energy-0893,893,224.40678854739465,Apartment,Block 36,13,22,13,Street 23,892,893
+home_energy-0894,894,358.1986231503739,Row house,Block 36,14,22,14,Street 23,893,894
+home_energy-0895,895,340.492167833696,Apartment,Block 36,15,22,15,Street 23,894,895
+home_energy-0896,896,1008.9308604103701,Row house,Block 36,16,22,16,Street 23,895,896
+home_energy-0897,897,444.2580301994677,Row house,Block 36,17,22,17,Street 23,896,897
+home_energy-0898,898,652.9527802154031,Row house,Block 36,18,22,18,Street 23,897,898
+home_energy-0899,899,342.3240320251751,Row house,Block 36,19,22,19,Street 23,898,899
+home_energy-0900,900,660.7748017905415,Detached house,Block 36,20,22,20,Street 23,899,900
+home_energy-0901,901,575.0945990096996,Row house,Block 37,21,22,21,Street 23,900,901
+home_energy-0902,902,294.112363130217,Apartment,Block 37,22,22,22,Street 23,901,902
+home_energy-0903,903,891.888919054667,Detached house,Block 37,23,22,23,Street 23,902,903
+home_energy-0904,904,515.3989317625908,Row house,Block 37,24,22,24,Street 23,903,904
+home_energy-0905,905,314.53512394128376,Apartment,Block 37,25,22,25,Street 23,904,905
+home_energy-0906,906,490.9679790631165,Row house,Block 37,26,22,26,Street 23,905,906
+home_energy-0907,907,748.4768624167035,Row house,Block 37,27,22,27,Street 23,906,907
+home_energy-0908,908,486.2272329073945,Row house,Block 37,28,22,28,Street 23,907,908
+home_energy-0909,909,641.7559934073965,Row house,Block 37,29,22,29,Street 23,908,909
+home_energy-0910,910,291.1075925274068,Apartment,Block 37,30,22,30,Street 23,909,910
+home_energy-0911,911,509.113631957613,Row house,Block 37,31,22,31,Street 23,910,911
+home_energy-0912,912,358.83901790110053,Row house,Block 37,32,22,32,Street 23,911,912
+home_energy-0913,913,407.5850411541919,Detached house,Block 37,33,22,33,Street 23,912,913
+home_energy-0914,914,277.11800400941206,Apartment,Block 37,34,22,34,Street 23,913,914
+home_energy-0915,915,323.90031200340036,Apartment,Block 37,35,22,35,Street 23,914,915
+home_energy-0916,916,661.5941262529035,Detached house,Block 37,36,22,36,Street 23,915,916
+home_energy-0917,917,369.8283864699055,Apartment,Block 37,37,22,37,Street 23,916,917
+home_energy-0918,918,600.2109267786925,Detached house,Block 37,38,22,38,Street 23,917,918
+home_energy-0919,919,324.8349856919577,Row house,Block 37,39,22,39,Street 23,918,919
+home_energy-0920,920,489.78558522309896,Detached house,Block 37,40,22,40,Street 23,919,920
+home_energy-0921,921,381.8274238788366,Apartment,Block 37,1,23,1,Street 24,920,921
+home_energy-0922,922,384.3357825925355,Row house,Block 37,2,23,2,Street 24,921,922
+home_energy-0923,923,493.3740734074284,Row house,Block 37,3,23,3,Street 24,922,923
+home_energy-0924,924,204.86823241551753,Apartment,Block 37,4,23,4,Street 24,923,924
+home_energy-0925,925,585.367900557908,Detached house,Block 37,5,23,5,Street 24,924,925
+home_energy-0926,926,312.15346601015676,Apartment,Block 38,6,23,6,Street 24,925,926
+home_energy-0927,927,681.7122847113943,Row house,Block 38,7,23,7,Street 24,926,927
+home_energy-0928,928,227.61524538437507,Apartment,Block 38,8,23,8,Street 24,927,928
+home_energy-0929,929,318.52203692925303,Row house,Block 38,9,23,9,Street 24,928,929
+home_energy-0930,930,490.0551395578274,Row house,Block 38,10,23,10,Street 24,929,930
+home_energy-0931,931,795.5363346505711,Detached house,Block 38,11,23,11,Street 24,930,931
+home_energy-0932,932,666.6518853376552,Detached house,Block 38,12,23,12,Street 24,931,932
+home_energy-0933,933,450.5477536339175,Apartment,Block 38,13,23,13,Street 24,932,933
+home_energy-0934,934,186.56572866712355,Apartment,Block 38,14,23,14,Street 24,933,934
+home_energy-0935,935,383.35613026167516,Row house,Block 38,15,23,15,Street 24,934,935
+home_energy-0936,936,758.4420764546139,Detached house,Block 38,16,23,16,Street 24,935,936
+home_energy-0937,937,239.98965998686728,Apartment,Block 38,17,23,17,Street 24,936,937
+home_energy-0938,938,542.4259688353948,Row house,Block 38,18,23,18,Street 24,937,938
+home_energy-0939,939,491.07939674850894,Row house,Block 38,19,23,19,Street 24,938,939
+home_energy-0940,940,454.9842510851806,Row house,Block 38,20,23,20,Street 24,939,940
+home_energy-0941,941,1010.6246956027848,Row house,Block 38,21,23,21,Street 24,940,941
+home_energy-0942,942,231.71056023387658,Apartment,Block 38,22,23,22,Street 24,941,942
+home_energy-0943,943,453.1227176161485,Row house,Block 38,23,23,23,Street 24,942,943
+home_energy-0944,944,361.32064739425493,Apartment,Block 38,24,23,24,Street 24,943,944
+home_energy-0945,945,391.1872889148712,Row house,Block 38,25,23,25,Street 24,944,945
+home_energy-0946,946,789.1033415982786,Detached house,Block 38,26,23,26,Street 24,945,946
+home_energy-0947,947,633.5473772837717,Row house,Block 38,27,23,27,Street 24,946,947
+home_energy-0948,948,332.92707353839813,Apartment,Block 38,28,23,28,Street 24,947,948
+home_energy-0949,949,946.8235651442759,Detached house,Block 38,29,23,29,Street 24,948,949
+home_energy-0950,950,677.0517274132715,Detached house,Block 38,30,23,30,Street 24,949,950
+home_energy-0951,951,499.2124560986329,Row house,Block 39,31,23,31,Street 24,950,951
+home_energy-0952,952,1485.9282553544328,Detached house,Block 39,32,23,32,Street 24,951,952
+home_energy-0953,953,622.5422991172101,Row house,Block 39,33,23,33,Street 24,952,953
+home_energy-0954,954,721.8799970301181,Row house,Block 39,34,23,34,Street 24,953,954
+home_energy-0955,955,444.0942352613734,Row house,Block 39,35,23,35,Street 24,954,955
+home_energy-0956,956,506.0016284248002,Row house,Block 39,36,23,36,Street 24,955,956
+home_energy-0957,957,487.63994259882986,Apartment,Block 39,37,23,37,Street 24,956,957
+home_energy-0958,958,353.56743133515283,Apartment,Block 39,38,23,38,Street 24,957,958
+home_energy-0959,959,372.3077386378226,Row house,Block 39,39,23,39,Street 24,958,959
+home_energy-0960,960,412.7175549303345,Row house,Block 39,40,23,40,Street 24,959,960
+home_energy-0961,961,818.8011886547446,Detached house,Block 39,1,24,1,Street 25,960,961
+home_energy-0962,962,865.9903096671969,Row house,Block 39,2,24,2,Street 25,961,962
+home_energy-0963,963,981.1152132693041,Detached house,Block 39,3,24,3,Street 25,962,963
+home_energy-0964,964,665.0638532377443,Detached house,Block 39,4,24,4,Street 25,963,964
+home_energy-0965,965,831.9702726965448,Detached house,Block 39,5,24,5,Street 25,964,965
+home_energy-0966,966,852.9862457483298,Detached house,Block 39,6,24,6,Street 25,965,966
+home_energy-0967,967,506.49849285449665,Detached house,Block 39,7,24,7,Street 25,966,967
+home_energy-0968,968,536.2377354671947,Row house,Block 39,8,24,8,Street 25,967,968
+home_energy-0969,969,310.3263766936301,Apartment,Block 39,9,24,9,Street 25,968,969
+home_energy-0970,970,800.231937925352,Detached house,Block 39,10,24,10,Street 25,969,970
+home_energy-0971,971,640.1459422664141,Detached house,Block 39,11,24,11,Street 25,970,971
+home_energy-0972,972,385.8905362100518,Apartment,Block 39,12,24,12,Street 25,971,972
+home_energy-0973,973,478.75242204009044,Row house,Block 39,13,24,13,Street 25,972,973
+home_energy-0974,974,429.7726133268961,Row house,Block 39,14,24,14,Street 25,973,974
+home_energy-0975,975,601.4537621579946,Apartment,Block 39,15,24,15,Street 25,974,975
+home_energy-0976,976,319.9317778087393,Apartment,Block 40,16,24,16,Street 25,975,976
+home_energy-0977,977,373.42175449412326,Row house,Block 40,17,24,17,Street 25,976,977
+home_energy-0978,978,1253.9588798164204,Detached house,Block 40,18,24,18,Street 25,977,978
+home_energy-0979,979,546.807998509666,Apartment,Block 40,19,24,19,Street 25,978,979
+home_energy-0980,980,650.7788485501021,Detached house,Block 40,20,24,20,Street 25,979,980
+home_energy-0981,981,314.28641126932047,Apartment,Block 40,21,24,21,Street 25,980,981
+home_energy-0982,982,823.5737151651023,Detached house,Block 40,22,24,22,Street 25,981,982
+home_energy-0983,983,498.1872429236289,Row house,Block 40,23,24,23,Street 25,982,983
+home_energy-0984,984,573.2318001523663,Detached house,Block 40,24,24,24,Street 25,983,984
+home_energy-0985,985,406.37174275318273,Row house,Block 40,25,24,25,Street 25,984,985
+home_energy-0986,986,1067.1100181184522,Row house,Block 40,26,24,26,Street 25,985,986
+home_energy-0987,987,467.68570345109424,Row house,Block 40,27,24,27,Street 25,986,987
+home_energy-0988,988,304.5585154685046,Apartment,Block 40,28,24,28,Street 25,987,988
+home_energy-0989,989,707.8901345404352,Row house,Block 40,29,24,29,Street 25,988,989
+home_energy-0990,990,309.1786115077185,Apartment,Block 40,30,24,30,Street 25,989,990
+home_energy-0991,991,709.1035228060716,Detached house,Block 40,31,24,31,Street 25,990,991
+home_energy-0992,992,633.1672569164746,Detached house,Block 40,32,24,32,Street 25,991,992
+home_energy-0993,993,418.63003913707485,Apartment,Block 40,33,24,33,Street 25,992,993
+home_energy-0994,994,596.030818702897,Row house,Block 40,34,24,34,Street 25,993,994
+home_energy-0995,995,1212.5303415553622,Detached house,Block 40,35,24,35,Street 25,994,995
+home_energy-0996,996,313.8605666122628,Apartment,Block 40,36,24,36,Street 25,995,996
+home_energy-0997,997,1280.3345651674388,Detached house,Block 40,37,24,37,Street 25,996,997
+home_energy-0998,998,586.688233132049,Row house,Block 40,38,24,38,Street 25,997,998
+home_energy-0999,999,738.8662633097763,Detached house,Block 40,39,24,39,Street 25,998,999
+home_energy-1000,1000,409.22253595796656,Apartment,Block 40,40,24,40,Street 25,999,1000
+home_energy-1001,1001,581.7750448086351,Row house,Block 41,1,25,1,Street 26,1000,1001
+home_energy-1002,1002,569.5008717096334,Row house,Block 41,2,25,2,Street 26,1001,1002
+home_energy-1003,1003,646.1944924464334,Detached house,Block 41,3,25,3,Street 26,1002,1003
+home_energy-1004,1004,323.7667225966582,Apartment,Block 41,4,25,4,Street 26,1003,1004
+home_energy-1005,1005,764.1204433137065,Detached house,Block 41,5,25,5,Street 26,1004,1005
+home_energy-1006,1006,1009.454446141055,Detached house,Block 41,6,25,6,Street 26,1005,1006
+home_energy-1007,1007,770.891177199214,Row house,Block 41,7,25,7,Street 26,1006,1007
+home_energy-1008,1008,428.31871749498765,Apartment,Block 41,8,25,8,Street 26,1007,1008
+home_energy-1009,1009,417.6321209836838,Apartment,Block 41,9,25,9,Street 26,1008,1009
+home_energy-1010,1010,730.6012454944523,Row house,Block 41,10,25,10,Street 26,1009,1010
+home_energy-1011,1011,759.406661919436,Row house,Block 41,11,25,11,Street 26,1010,1011
+home_energy-1012,1012,297.15003239520416,Apartment,Block 41,12,25,12,Street 26,1011,1012
+home_energy-1013,1013,235.42815418129524,Apartment,Block 41,13,25,13,Street 26,1012,1013
+home_energy-1014,1014,851.0991511216737,Detached house,Block 41,14,25,14,Street 26,1013,1014
+home_energy-1015,1015,525.3382225679882,Apartment,Block 41,15,25,15,Street 26,1014,1015
+home_energy-1016,1016,360.3854125724856,Row house,Block 41,16,25,16,Street 26,1015,1016
+home_energy-1017,1017,393.864868662665,Row house,Block 41,17,25,17,Street 26,1016,1017
+home_energy-1018,1018,826.5904981456993,Detached house,Block 41,18,25,18,Street 26,1017,1018
+home_energy-1019,1019,282.99742767001226,Apartment,Block 41,19,25,19,Street 26,1018,1019
+home_energy-1020,1020,450.1831375527347,Apartment,Block 41,20,25,20,Street 26,1019,1020
+home_energy-1021,1021,831.0572734028772,Detached house,Block 41,21,25,21,Street 26,1020,1021
+home_energy-1022,1022,430.31377953775785,Apartment,Block 41,22,25,22,Street 26,1021,1022
+home_energy-1023,1023,574.7057736132263,Row house,Block 41,23,25,23,Street 26,1022,1023
+home_energy-1024,1024,917.1127472905613,Detached house,Block 41,24,25,24,Street 26,1023,1024
+home_energy-1025,1025,369.0598526707811,Row house,Block 41,25,25,25,Street 26,1024,1025
+home_energy-1026,1026,615.5866646033917,Detached house,Block 42,26,25,26,Street 26,1025,1026
+home_energy-1027,1027,170.68567365222992,Apartment,Block 42,27,25,27,Street 26,1026,1027
+home_energy-1028,1028,244.20008175508787,Apartment,Block 42,28,25,28,Street 26,1027,1028
+home_energy-1029,1029,634.0746950478754,Detached house,Block 42,29,25,29,Street 26,1028,1029
+home_energy-1030,1030,341.04264636762014,Apartment,Block 42,30,25,30,Street 26,1029,1030
+home_energy-1031,1031,529.1511103540541,Detached house,Block 42,31,25,31,Street 26,1030,1031
+home_energy-1032,1032,824.0008948129156,Row house,Block 42,32,25,32,Street 26,1031,1032
+home_energy-1033,1033,1077.7374024269332,Detached house,Block 42,33,25,33,Street 26,1032,1033
+home_energy-1034,1034,226.8583792064171,Apartment,Block 42,34,25,34,Street 26,1033,1034
+home_energy-1035,1035,430.5951340483984,Detached house,Block 42,35,25,35,Street 26,1034,1035
+home_energy-1036,1036,190.42652517258463,Apartment,Block 42,36,25,36,Street 26,1035,1036
+home_energy-1037,1037,337.6370663118892,Apartment,Block 42,37,25,37,Street 26,1036,1037
+home_energy-1038,1038,212.4801402854076,Apartment,Block 42,38,25,38,Street 26,1037,1038
+home_energy-1039,1039,443.4709449918824,Row house,Block 42,39,25,39,Street 26,1038,1039
+home_energy-1040,1040,885.1849387485905,Detached house,Block 42,40,25,40,Street 26,1039,1040
+home_energy-1041,1041,346.3383605630436,Apartment,Block 42,1,26,1,Street 27,1040,1041
+home_energy-1042,1042,603.4270402829882,Row house,Block 42,2,26,2,Street 27,1041,1042
+home_energy-1043,1043,209.33783570755486,Apartment,Block 42,3,26,3,Street 27,1042,1043
+home_energy-1044,1044,589.9085563465726,Row house,Block 42,4,26,4,Street 27,1043,1044
+home_energy-1045,1045,920.7535339918869,Detached house,Block 42,5,26,5,Street 27,1044,1045
+home_energy-1046,1046,995.1168120868128,Detached house,Block 42,6,26,6,Street 27,1045,1046
+home_energy-1047,1047,394.9373311367907,Apartment,Block 42,7,26,7,Street 27,1046,1047
+home_energy-1048,1048,330.55653443440804,Row house,Block 42,8,26,8,Street 27,1047,1048
+home_energy-1049,1049,148.26317885878387,Apartment,Block 42,9,26,9,Street 27,1048,1049
+home_energy-1050,1050,344.1669684055718,Apartment,Block 42,10,26,10,Street 27,1049,1050
+home_energy-1051,1051,488.2431606289303,Apartment,Block 43,11,26,11,Street 27,1050,1051
+home_energy-1052,1052,377.20289400716916,Row house,Block 43,12,26,12,Street 27,1051,1052
+home_energy-1053,1053,375.99732159080173,Row house,Block 43,13,26,13,Street 27,1052,1053
+home_energy-1054,1054,500.88880411102576,Row house,Block 43,14,26,14,Street 27,1053,1054
+home_energy-1055,1055,657.7435725300405,Row house,Block 43,15,26,15,Street 27,1054,1055
+home_energy-1056,1056,592.6721769329255,Row house,Block 43,16,26,16,Street 27,1055,1056
+home_energy-1057,1057,333.58980614081133,Row house,Block 43,17,26,17,Street 27,1056,1057
+home_energy-1058,1058,417.5293314142272,Row house,Block 43,18,26,18,Street 27,1057,1058
+home_energy-1059,1059,620.9366201835252,Detached house,Block 43,19,26,19,Street 27,1058,1059
+home_energy-1060,1060,565.1441257948857,Row house,Block 43,20,26,20,Street 27,1059,1060
+home_energy-1061,1061,922.4900093840694,Detached house,Block 43,21,26,21,Street 27,1060,1061
+home_energy-1062,1062,232.46668688978866,Apartment,Block 43,22,26,22,Street 27,1061,1062
+home_energy-1063,1063,577.0333406994687,Detached house,Block 43,23,26,23,Street 27,1062,1063
+home_energy-1064,1064,519.0514686967543,Row house,Block 43,24,26,24,Street 27,1063,1064
+home_energy-1065,1065,689.3365349807814,Detached house,Block 43,25,26,25,Street 27,1064,1065
+home_energy-1066,1066,240.61367386138167,Apartment,Block 43,26,26,26,Street 27,1065,1066
+home_energy-1067,1067,264.67663063904985,Apartment,Block 43,27,26,27,Street 27,1066,1067
+home_energy-1068,1068,363.25578169532105,Apartment,Block 43,28,26,28,Street 27,1067,1068
+home_energy-1069,1069,272.76555560124734,Apartment,Block 43,29,26,29,Street 27,1068,1069
+home_energy-1070,1070,292.41163218786306,Apartment,Block 43,30,26,30,Street 27,1069,1070
+home_energy-1071,1071,377.6725027005514,Row house,Block 43,31,26,31,Street 27,1070,1071
+home_energy-1072,1072,362.4604755068964,Apartment,Block 43,32,26,32,Street 27,1071,1072
+home_energy-1073,1073,259.580362085137,Apartment,Block 43,33,26,33,Street 27,1072,1073
+home_energy-1074,1074,515.7300354047978,Row house,Block 43,34,26,34,Street 27,1073,1074
+home_energy-1075,1075,319.1674497931296,Apartment,Block 43,35,26,35,Street 27,1074,1075
+home_energy-1076,1076,532.3198159127276,Row house,Block 44,36,26,36,Street 27,1075,1076
+home_energy-1077,1077,296.28064806396924,Apartment,Block 44,37,26,37,Street 27,1076,1077
+home_energy-1078,1078,903.2861224102586,Detached house,Block 44,38,26,38,Street 27,1077,1078
+home_energy-1079,1079,545.5038644543457,Row house,Block 44,39,26,39,Street 27,1078,1079
+home_energy-1080,1080,515.8939335831965,Apartment,Block 44,40,26,40,Street 27,1079,1080
+home_energy-1081,1081,717.0239761574998,Detached house,Block 44,1,27,1,Street 28,1080,1081
+home_energy-1082,1082,751.0477426055797,Row house,Block 44,2,27,2,Street 28,1081,1082
+home_energy-1083,1083,547.235891155354,Apartment,Block 44,3,27,3,Street 28,1082,1083
+home_energy-1084,1084,464.18794149999275,Apartment,Block 44,4,27,4,Street 28,1083,1084
+home_energy-1085,1085,748.905333154858,Row house,Block 44,5,27,5,Street 28,1084,1085
+home_energy-1086,1086,858.8081665364884,Detached house,Block 44,6,27,6,Street 28,1085,1086
+home_energy-1087,1087,1061.8248186431365,Detached house,Block 44,7,27,7,Street 28,1086,1087
+home_energy-1088,1088,1064.90940152563,Detached house,Block 44,8,27,8,Street 28,1087,1088
+home_energy-1089,1089,235.9508602348012,Apartment,Block 44,9,27,9,Street 28,1088,1089
+home_energy-1090,1090,347.18275455115133,Apartment,Block 44,10,27,10,Street 28,1089,1090
+home_energy-1091,1091,418.85884041586183,Row house,Block 44,11,27,11,Street 28,1090,1091
+home_energy-1092,1092,219.16242668549182,Apartment,Block 44,12,27,12,Street 28,1091,1092
+home_energy-1093,1093,924.9284537906195,Detached house,Block 44,13,27,13,Street 28,1092,1093
+home_energy-1094,1094,687.6154661192877,Row house,Block 44,14,27,14,Street 28,1093,1094
+home_energy-1095,1095,763.6820477068524,Detached house,Block 44,15,27,15,Street 28,1094,1095
+home_energy-1096,1096,448.47509170603814,Apartment,Block 44,16,27,16,Street 28,1095,1096
+home_energy-1097,1097,1107.4063541017906,Detached house,Block 44,17,27,17,Street 28,1096,1097
+home_energy-1098,1098,395.70779037890503,Apartment,Block 44,18,27,18,Street 28,1097,1098
+home_energy-1099,1099,805.3588946503243,Detached house,Block 44,19,27,19,Street 28,1098,1099
+home_energy-1100,1100,1143.7655721439412,Detached house,Block 44,20,27,20,Street 28,1099,1100
+home_energy-1101,1101,600.2568490275589,Apartment,Block 45,21,27,21,Street 28,1100,1101
+home_energy-1102,1102,300.73891107661194,Row house,Block 45,22,27,22,Street 28,1101,1102
+home_energy-1103,1103,440.57435576293955,Apartment,Block 45,23,27,23,Street 28,1102,1103
+home_energy-1104,1104,393.5235662690214,Row house,Block 45,24,27,24,Street 28,1103,1104
+home_energy-1105,1105,717.4609594407714,Row house,Block 45,25,27,25,Street 28,1104,1105
+home_energy-1106,1106,1159.7269604716973,Detached house,Block 45,26,27,26,Street 28,1105,1106
+home_energy-1107,1107,493.39088992497153,Row house,Block 45,27,27,27,Street 28,1106,1107
+home_energy-1108,1108,489.568395168224,Row house,Block 45,28,27,28,Street 28,1107,1108
+home_energy-1109,1109,352.76844969319063,Apartment,Block 45,29,27,29,Street 28,1108,1109
+home_energy-1110,1110,578.13639830057,Row house,Block 45,30,27,30,Street 28,1109,1110
+home_energy-1111,1111,334.0939282315106,Apartment,Block 45,31,27,31,Street 28,1110,1111
+home_energy-1112,1112,499.5769114466642,Apartment,Block 45,32,27,32,Street 28,1111,1112
+home_energy-1113,1113,348.52655417080007,Row house,Block 45,33,27,33,Street 28,1112,1113
+home_energy-1114,1114,305.3397398086468,Apartment,Block 45,34,27,34,Street 28,1113,1114
+home_energy-1115,1115,678.2360763305493,Row house,Block 45,35,27,35,Street 28,1114,1115
+home_energy-1116,1116,325.71997145872376,Apartment,Block 45,36,27,36,Street 28,1115,1116
+home_energy-1117,1117,517.8529579090622,Row house,Block 45,37,27,37,Street 28,1116,1117
+home_energy-1118,1118,787.6147476531094,Detached house,Block 45,38,27,38,Street 28,1117,1118
+home_energy-1119,1119,1147.1120921003333,Detached house,Block 45,39,27,39,Street 28,1118,1119
+home_energy-1120,1120,1061.9745280503016,Detached house,Block 45,40,27,40,Street 28,1119,1120
+home_energy-1121,1121,579.2938053444817,Detached house,Block 45,1,28,1,Street 29,1120,1121
+home_energy-1122,1122,252.3593339342516,Apartment,Block 45,2,28,2,Street 29,1121,1122
+home_energy-1123,1123,761.4138992508118,Detached house,Block 45,3,28,3,Street 29,1122,1123
+home_energy-1124,1124,535.3322427865807,Row house,Block 45,4,28,4,Street 29,1123,1124
+home_energy-1125,1125,732.3659510127013,Row house,Block 45,5,28,5,Street 29,1124,1125
+home_energy-1126,1126,347.1502156577616,Apartment,Block 46,6,28,6,Street 29,1125,1126
+home_energy-1127,1127,839.983370445871,Row house,Block 46,7,28,7,Street 29,1126,1127
+home_energy-1128,1128,629.2142330457955,Apartment,Block 46,8,28,8,Street 29,1127,1128
+home_energy-1129,1129,435.5205675718876,Row house,Block 46,9,28,9,Street 29,1128,1129
+home_energy-1130,1130,378.57667173394947,Apartment,Block 46,10,28,10,Street 29,1129,1130
+home_energy-1131,1131,770.2610013404374,Row house,Block 46,11,28,11,Street 29,1130,1131
+home_energy-1132,1132,606.6455085176628,Row house,Block 46,12,28,12,Street 29,1131,1132
+home_energy-1133,1133,627.302875954428,Row house,Block 46,13,28,13,Street 29,1132,1133
+home_energy-1134,1134,493.3697920700347,Row house,Block 46,14,28,14,Street 29,1133,1134
+home_energy-1135,1135,479.6464705274756,Row house,Block 46,15,28,15,Street 29,1134,1135
+home_energy-1136,1136,601.9949874420515,Row house,Block 46,16,28,16,Street 29,1135,1136
+home_energy-1137,1137,1179.7925012706844,Detached house,Block 46,17,28,17,Street 29,1136,1137
+home_energy-1138,1138,262.96365256821286,Apartment,Block 46,18,28,18,Street 29,1137,1138
+home_energy-1139,1139,345.37692581504075,Apartment,Block 46,19,28,19,Street 29,1138,1139
+home_energy-1140,1140,972.517176181367,Row house,Block 46,20,28,20,Street 29,1139,1140
+home_energy-1141,1141,825.9957660686957,Detached house,Block 46,21,28,21,Street 29,1140,1141
+home_energy-1142,1142,595.9270966116894,Row house,Block 46,22,28,22,Street 29,1141,1142
+home_energy-1143,1143,720.635210492907,Row house,Block 46,23,28,23,Street 29,1142,1143
+home_energy-1144,1144,428.48126169419703,Apartment,Block 46,24,28,24,Street 29,1143,1144
+home_energy-1145,1145,541.008152384437,Row house,Block 46,25,28,25,Street 29,1144,1145
+home_energy-1146,1146,531.1761131752406,Row house,Block 46,26,28,26,Street 29,1145,1146
+home_energy-1147,1147,896.2581903758391,Row house,Block 46,27,28,27,Street 29,1146,1147
+home_energy-1148,1148,660.3065587317654,Detached house,Block 46,28,28,28,Street 29,1147,1148
+home_energy-1149,1149,584.0441940717726,Detached house,Block 46,29,28,29,Street 29,1148,1149
+home_energy-1150,1150,1224.4175647304153,Detached house,Block 46,30,28,30,Street 29,1149,1150
+home_energy-1151,1151,959.3975832354142,Row house,Block 47,31,28,31,Street 29,1150,1151
+home_energy-1152,1152,313.11101795728047,Apartment,Block 47,32,28,32,Street 29,1151,1152
+home_energy-1153,1153,856.4480561448909,Row house,Block 47,33,28,33,Street 29,1152,1153
+home_energy-1154,1154,734.2449141361446,Row house,Block 47,34,28,34,Street 29,1153,1154
+home_energy-1155,1155,405.59106351255264,Apartment,Block 47,35,28,35,Street 29,1154,1155
+home_energy-1156,1156,1053.6094876149573,Detached house,Block 47,36,28,36,Street 29,1155,1156
+home_energy-1157,1157,1149.5796203290315,Row house,Block 47,37,28,37,Street 29,1156,1157
+home_energy-1158,1158,826.6549015236108,Row house,Block 47,38,28,38,Street 29,1157,1158
+home_energy-1159,1159,502.49698174216957,Apartment,Block 47,39,28,39,Street 29,1158,1159
+home_energy-1160,1160,492.7231211167207,Apartment,Block 47,40,28,40,Street 29,1159,1160
+home_energy-1161,1161,856.2001612426418,Detached house,Block 47,1,29,1,Street 30,1160,1161
+home_energy-1162,1162,602.4443760909263,Row house,Block 47,2,29,2,Street 30,1161,1162
+home_energy-1163,1163,403.8508840963198,Apartment,Block 47,3,29,3,Street 30,1162,1163
+home_energy-1164,1164,786.7597770361838,Detached house,Block 47,4,29,4,Street 30,1163,1164
+home_energy-1165,1165,776.8940338979079,Row house,Block 47,5,29,5,Street 30,1164,1165
+home_energy-1166,1166,1446.8882138914832,Detached house,Block 47,6,29,6,Street 30,1165,1166
+home_energy-1167,1167,644.3350486616362,Row house,Block 47,7,29,7,Street 30,1166,1167
+home_energy-1168,1168,518.5857351894444,Row house,Block 47,8,29,8,Street 30,1167,1168
+home_energy-1169,1169,332.92667461539435,Apartment,Block 47,9,29,9,Street 30,1168,1169
+home_energy-1170,1170,1070.2423094979588,Row house,Block 47,10,29,10,Street 30,1169,1170
+home_energy-1171,1171,353.8847585963707,Apartment,Block 47,11,29,11,Street 30,1170,1171
+home_energy-1172,1172,459.5902766985245,Row house,Block 47,12,29,12,Street 30,1171,1172
+home_energy-1173,1173,424.36690696463717,Row house,Block 47,13,29,13,Street 30,1172,1173
+home_energy-1174,1174,366.10322034506606,Apartment,Block 47,14,29,14,Street 30,1173,1174
+home_energy-1175,1175,954.6937147255924,Row house,Block 47,15,29,15,Street 30,1174,1175
+home_energy-1176,1176,1104.7872079382562,Detached house,Block 48,16,29,16,Street 30,1175,1176
+home_energy-1177,1177,586.6222487064458,Row house,Block 48,17,29,17,Street 30,1176,1177
+home_energy-1178,1178,608.2498328151843,Detached house,Block 48,18,29,18,Street 30,1177,1178
+home_energy-1179,1179,629.52376265985,Row house,Block 48,19,29,19,Street 30,1178,1179
+home_energy-1180,1180,716.8214543245912,Detached house,Block 48,20,29,20,Street 30,1179,1180
+home_energy-1181,1181,590.6502357374688,Row house,Block 48,21,29,21,Street 30,1180,1181
+home_energy-1182,1182,602.0531844374677,Apartment,Block 48,22,29,22,Street 30,1181,1182
+home_energy-1183,1183,460.13588749254086,Row house,Block 48,23,29,23,Street 30,1182,1183
+home_energy-1184,1184,327.3130972235055,Row house,Block 48,24,29,24,Street 30,1183,1184
+home_energy-1185,1185,873.8330950740593,Row house,Block 48,25,29,25,Street 30,1184,1185
+home_energy-1186,1186,470.0557002928835,Row house,Block 48,26,29,26,Street 30,1185,1186
+home_energy-1187,1187,297.4431560046418,Apartment,Block 48,27,29,27,Street 30,1186,1187
+home_energy-1188,1188,301.9331706204124,Row house,Block 48,28,29,28,Street 30,1187,1188
+home_energy-1189,1189,618.312160965379,Row house,Block 48,29,29,29,Street 30,1188,1189
+home_energy-1190,1190,678.3507528255086,Row house,Block 48,30,29,30,Street 30,1189,1190
+home_energy-1191,1191,534.1596275263796,Row house,Block 48,31,29,31,Street 30,1190,1191
+home_energy-1192,1192,437.48964689584085,Apartment,Block 48,32,29,32,Street 30,1191,1192
+home_energy-1193,1193,279.91021491458093,Apartment,Block 48,33,29,33,Street 30,1192,1193
+home_energy-1194,1194,472.9145328388825,Apartment,Block 48,34,29,34,Street 30,1193,1194
+home_energy-1195,1195,967.2417228349774,Detached house,Block 48,35,29,35,Street 30,1194,1195
+home_energy-1196,1196,842.6403025658725,Row house,Block 48,36,29,36,Street 30,1195,1196
+home_energy-1197,1197,191.30585428298073,Apartment,Block 48,37,29,37,Street 30,1196,1197
+home_energy-1198,1198,217.06311228710874,Apartment,Block 48,38,29,38,Street 30,1197,1198
+home_energy-1199,1199,648.4508243271165,Row house,Block 48,39,29,39,Street 30,1198,1199
+home_energy-1200,1200,556.2519929905318,Row house,Block 48,40,29,40,Street 30,1199,1200
